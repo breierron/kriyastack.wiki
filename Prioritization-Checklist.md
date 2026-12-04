@@ -6,6 +6,12 @@ Use this page to work through the current open backlog in dependency order. This
 
 Each **Recommended prompt** is collapsed by default. Copy the prompt for the specific task only after checking its blockers and Ron's approval comment. Prompts allow research and refinement before approval, but not implementation or consequential writes.
 
+## Coordinator, research, and review flow
+
+- Start with Sutra for ordinary work. Sutra coordinates the handoffs; direct specialist conversations are for unique use cases.
+- When a task needs unfamiliar or version-sensitive technical research, Sutra can explicitly delegate a bounded question to Vidya through Copilot. Pass the relevant repository/version context and ask for authoritative citations. Do not assume automatic Issue/comment triggers or direct agent-to-agent messaging. Vidya's findings are advisory; Wiki drafts require Ron's explicit approval before publication.
+- After Karma pushes or updates a PR, Sutra initiates Dharma rereview before asking Ron to review. Route requested changes back to Karma and repeat, with a maximum of three rereview rounds; if unresolved, stop and escalate to Ron. After Dharma approves, present the PR to Ron. Never merge automatically.
+
 ## Approval rule
 
 Before implementation or other consequential project changes, make sure the relevant Issue has an explicit Ron approval comment naming the scope being approved. An example is: **“Approved: proceed with the scope and acceptance criteria in this Issue.”** Research and issue refinement may happen before approval; code, Wiki publication, and other consequential writes wait for it. If the approved scope changes, get renewed approval. Ron makes all merge and final approval decisions.
@@ -14,45 +20,17 @@ Start by reviewing [#21 - Require Ron approval in Issue comments before agent ex
 
 ## Recommended sequence
 
-### 1. Finish the active Strava PR
+### 1. Completed Strava PR
 
 - [x] Review [PR #11 - feat: import Strava runs from CSV](https://github.com/breierron/kriyastack/pull/11), linked to [Issue #9](https://github.com/breierron/kriyastack/issues/9).
 - [x] Check the current diff and run relevant tests; PR #11 was merged.
-- [ ] Request Dharma's review and record it on the Issue/PR as appropriate.
+- [x] The pre-merge Dharma review step is no longer actionable after the merge.
 - [x] Ron decided to merge PR #11.
-
-<details>
-<summary>Recommended prompt for PR #11 / Issue #9</summary>
-
-```text
-Sutra, coordinate completion of PR #11 against Issue #9. PR #11 is merged, so verify the final diff and relevant test results and summarize any unresolved findings or follow-up work. Initiate Dharma for review only if Ron wants it recorded on the Issue/PR. Confirm Ron's explicit approval before any consequential change. Do not merge or change code without Ron's approval.
-```
-
-</details>
 
 ### 2. Establish review and research workflows
 
 - [x] [#10 - Record Dharma reviews and refinements on Issues](https://github.com/breierron/kriyastack/issues/10): implemented and verified through merged [PR #22](https://github.com/breierron/kriyastack/pull/22).
-
-<details>
-<summary>Recommended prompt for Issue #10</summary>
-
-```text
-Sutra, initiate work on Issue #10. First verify that Ron explicitly approved it in the Issue comments; if approval is missing, stop after review and request it. Once approved, coordinate Karma's implementation and Dharma's review. Implement only the criteria for recording Dharma's reviews and refinements on Issues, keep comments attributable, include no-change reviews, and run focused validation. Do not change unrelated workflows.
-```
-
-</details>
-
-- [ ] [#14 - Add a documentation research agent](https://github.com/breierron/kriyastack/issues/14): define the version-aware, source-citing research role and invocation workflow. Wiki drafts require Ron's explicit approval before publication.
-
-<details>
-<summary>Recommended prompt for Issue #14</summary>
-
-```text
-Sutra, initiate Issue #14 and coordinate its refinement. Have Dharma define the research-agent role and supported invocation workflow. Verify how the current platform lets agents request research; do not promise unsupported automatic access. Keep “learning the stack” to task-relevant repository context and current documentation, not model training or assumed persistent memory. Keep Wiki content as a cited draft until Ron explicitly approves that draft in comments.
-```
-
-</details>
+- [x] [#14 - Add a documentation research agent](https://github.com/breierron/kriyastack/issues/14): implemented as [Vidya](https://github.com/breierron/kriyastack/pull/23), merged and closed. Use the Coordinator, research, and review flow above for future work with Vidya.
 
 ### 3. Resolve agent identity and activity
 
@@ -63,6 +41,7 @@ Sutra, initiate Issue #14 and coordinate its refinement. Have Dharma define the 
 
 ```text
 Sutra, initiate Issue #12 and coordinate Dharma's review. Recommend a human-role name with meaning/context, distinct role personalities, and four coordinated abstract avatar concepts. Do not assume Ron's name or artwork choices. Do not have Karma edit the README, agent descriptions, or avatar assets until Ron explicitly approves the name and visual direction in this Issue's comments.
+If Ron requests linguistic or cultural context for a name, explicitly ask Vidya for bounded, source-cited research. Distinguish project metaphors from literal translations; Ron makes the final choice.
 ```
 
 </details>
@@ -73,7 +52,7 @@ Sutra, initiate Issue #12 and coordinate Dharma's review. Recommend a human-role
 <summary>Recommended prompt for Issue #13</summary>
 
 ```text
-Sutra, initiate Issue #13 only after verifying that #12 is complete, its avatar assets are approved and available, and Ron has explicitly approved Issue #13. Coordinate the implementation and review. Implement only the agreed activity signals. Use approved images in comment bodies with role labels; keep the actual GitHub account author clear. Use text-first CLI indicators and never claim live status the workflow cannot observe. Do not add dependencies or application UI.
+Sutra, initiate Issue #13 only after verifying that #12 is complete, its avatar assets are approved and available, and Ron has explicitly approved Issue #13. If the agreed activity signals depend on current GitHub or Copilot CLI capabilities, explicitly delegate a bounded research question to Vidya and use cited findings; do not assume automatic status detection. Coordinate Karma's implementation and Dharma's rereview flow. Use approved images in comment bodies with role labels; keep the actual GitHub account author clear. Use text-first CLI indicators and never claim live status the workflow cannot observe. Do not add dependencies or application UI.
 ```
 
 </details>
@@ -86,7 +65,7 @@ Sutra, initiate Issue #13 only after verifying that #12 is complete, its avatar 
 <summary>Recommended prompt for Issue #15</summary>
 
 ```text
-Sutra, initiate Issue #15. Before implementation, verify that Ron explicitly approved it in the Issue comments. Coordinate Karma's implementation and Dharma's review. Implement the backward-compatible planned/completed/imported workout models and toggleable table/calendar views. Keep dates optional for manual plans, record an editable actual completion date defaulting to today, preserve imported Strava fields, and keep undated legacy records discoverable without guessing dates. Have Dharma recommend whether a calendar library is needed; add none without Ron's approval. Run focused tests and preserve direct-open browser use.
+Sutra, initiate Issue #15. Before implementation, verify that Ron explicitly approved it in the Issue comments. Coordinate Karma's implementation and Dharma's review. Implement the backward-compatible planned/completed/imported workout models and toggleable table/calendar views. Keep dates optional for manual plans, record an editable actual completion date defaulting to today, preserve imported Strava fields, and keep undated legacy records discoverable without guessing dates. If calendar-library or browser-capability questions remain, explicitly ask Vidya for focused, current, source-cited research; Dharma assesses the design, and no library is added without Ron's approval. Run focused tests and preserve direct-open browser use.
 ```
 
 </details>
@@ -108,7 +87,7 @@ Sutra, initiate Issue #19 only after #15 is complete and Ron explicitly approved
 <summary>Recommended prompt for Issue #20</summary>
 
 ```text
-Sutra, initiate Issue #20 only after #15 and #19 are complete and Ron explicitly approved it. Have Dharma present sourced provider and architecture options covering authentication, privacy/data region, migration, conflicts, offline behavior, export/deletion, and cost. Do not initiate implementation or choose a provider until Ron approves one in this Issue's comments. Never commit credentials or risk silent data loss.
+Sutra, initiate Issue #20 only after #15 and #19 are complete and Ron explicitly approved it. Have Vidya research current provider documentation and return cited, version-aware findings covering authentication, privacy/data region, migration, conflicts, offline behavior, export/deletion, and cost. Have Dharma assess the architecture and tradeoffs. Do not initiate implementation or choose a provider until Ron approves one in this Issue's comments. Never commit credentials or risk silent data loss.
 ```
 
 </details>
@@ -158,12 +137,13 @@ Sutra, initiate Issue #18 only after all listed blockers are complete and Ron ha
 | --- | --- |
 | [PR #11](https://github.com/breierron/kriyastack/pull/11) | Merged; implements Issue #9 |
 | [PR #22](https://github.com/breierron/kriyastack/pull/22) | Merged; implements Issue #10 |
+| [PR #23](https://github.com/breierron/kriyastack/pull/23) | Merged; implements Issue #14 and adds Vidya |
 | [#5](https://github.com/breierron/kriyastack/issues/5) | Open; informational only |
 | [#9](https://github.com/breierron/kriyastack/issues/9) | Open; linked to PR #11 |
 | [#10](https://github.com/breierron/kriyastack/issues/10) | Closed; implemented by merged PR #22 |
 | [#12](https://github.com/breierron/kriyastack/issues/12) | Open; owner name/art approval needed |
 | [#13](https://github.com/breierron/kriyastack/issues/13) | Open; blocked by #12 |
-| [#14](https://github.com/breierron/kriyastack/issues/14) | Open |
+| [#14](https://github.com/breierron/kriyastack/issues/14) | Closed; implemented by merged PR #23 |
 | [#15](https://github.com/breierron/kriyastack/issues/15) | Open |
 | [#16](https://github.com/breierron/kriyastack/issues/16) | Open; blocked by #15 and #19 |
 | [#17](https://github.com/breierron/kriyastack/issues/17) | Open; deferred security review |
