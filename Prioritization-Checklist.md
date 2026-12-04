@@ -32,7 +32,7 @@ Sutra, coordinate completion of PR #11 against Issue #9. PR #11 is merged, so ve
 
 ### 2. Establish review and research workflows
 
-- [ ] [#10 - Record Dharma reviews and refinements on Issues](https://github.com/breierron/kriyastack/issues/10): implement and verify attributable review comments and refinement summaries.
+- [x] [#10 - Record Dharma reviews and refinements on Issues](https://github.com/breierron/kriyastack/issues/10): implemented and verified through merged [PR #22](https://github.com/breierron/kriyastack/pull/22).
 
 <details>
 <summary>Recommended prompt for Issue #10</summary>
@@ -157,9 +157,10 @@ Sutra, initiate Issue #18 only after all listed blockers are complete and Ron ha
 | Item | Status / dependency |
 | --- | --- |
 | [PR #11](https://github.com/breierron/kriyastack/pull/11) | Merged; implements Issue #9 |
+| [PR #22](https://github.com/breierron/kriyastack/pull/22) | Merged; implements Issue #10 |
 | [#5](https://github.com/breierron/kriyastack/issues/5) | Open; informational only |
 | [#9](https://github.com/breierron/kriyastack/issues/9) | Open; linked to PR #11 |
-| [#10](https://github.com/breierron/kriyastack/issues/10) | Open |
+| [#10](https://github.com/breierron/kriyastack/issues/10) | Closed; implemented by merged PR #22 |
 | [#12](https://github.com/breierron/kriyastack/issues/12) | Open; owner name/art approval needed |
 | [#13](https://github.com/breierron/kriyastack/issues/13) | Open; blocked by #12 |
 | [#14](https://github.com/breierron/kriyastack/issues/14) | Open |
