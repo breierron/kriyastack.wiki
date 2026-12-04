@@ -40,18 +40,9 @@ Start by reviewing [#21 - Require Ron approval in Issue comments before agent ex
 
 ### 4. Deliver workout views, then storage foundations
 
-- [ ] [#15 - Add toggleable table and calendar views for workouts](https://github.com/breierron/kriyastack/issues/15): includes backward-compatible planned, completed, and imported workout models; optional planned dates; editable actual completion dates; unscheduled visibility; table/calendar toggle.
+- [x] [#15 - Add toggleable table and calendar views for workouts](https://github.com/breierron/kriyastack/issues/15): completed in merged [PR #26](https://github.com/breierron/kriyastack/pull/26); Issue #15 is closed.
 
-<details>
-<summary>Recommended prompt for Issue #15</summary>
-
-```text
-Sutra, initiate Issue #15. Before implementation, verify that Ron explicitly approved it in the Issue comments. Coordinate Karma's implementation and Dharma's review. Implement the backward-compatible planned/completed/imported workout models and toggleable table/calendar views. Keep dates optional for manual plans, record an editable actual completion date defaulting to today, preserve imported Strava fields, and keep undated legacy records discoverable without guessing dates. If calendar-library or browser-capability questions remain, explicitly ask Vidya for focused, current, source-cited research; Dharma assesses the design, and no library is added without Ron's approval. Run focused tests and preserve direct-open browser use.
-```
-
-</details>
-
-- [ ] [#19 - Add a browser workout repository/service layer](https://github.com/breierron/kriyastack/issues/19): blocked by #15; keep local storage behind a small service boundary and preserve existing records.
+- [ ] [#19 - Add a browser workout repository/service layer](https://github.com/breierron/kriyastack/issues/19): #15 is complete; wait for Ron's explicit approval before starting. Keep local storage behind a small service boundary and preserve existing records.
 
 <details>
 <summary>Recommended prompt for Issue #19</summary>
@@ -62,7 +53,7 @@ Sutra, initiate Issue #19 only after #15 is complete and Ron explicitly approved
 
 </details>
 
-- [ ] [#20 - Move workout persistence to cloud storage](https://github.com/breierron/kriyastack/issues/20): blocked by #15 and #19. Dharma recommends options; Ron approves provider, authentication, migration, privacy, conflict, offline, and cost decisions before implementation.
+- [ ] [#20 - Move workout persistence to cloud storage](https://github.com/breierron/kriyastack/issues/20): blocked by #19; #15 is complete. Dharma recommends options; Ron approves provider, authentication, migration, privacy, conflict, offline, and cost decisions before implementation.
 
 <details>
 <summary>Recommended prompt for Issue #20</summary>
@@ -73,7 +64,7 @@ Sutra, initiate Issue #20 only after #15 and #19 are complete and Ron explicitly
 
 </details>
 
-- [ ] [#16 - Modularize the browser workout view](https://github.com/breierron/kriyastack/issues/16): blocked by #15 and #19. Reassess after those tasks and do only UI modularity that remains useful; close if the service layer resolves the concern.
+- [ ] [#16 - Modularize the browser workout view](https://github.com/breierron/kriyastack/issues/16): blocked by #19; #15 is complete. Reassess after the service layer and do only UI modularity that remains useful; close if the service layer resolves the concern.
 
 <details>
 <summary>Recommended prompt for Issue #16</summary>
@@ -121,19 +112,19 @@ Sutra, initiate Issue #18 only after all listed blockers are complete and Ron ha
 | [PR #23](https://github.com/breierron/kriyastack/pull/23) | Merged; implements Issue #14 and adds Vidya |
 | [PR #24](https://github.com/breierron/kriyastack/pull/24) | Merged; implements Issue #12 |
 | [PR #25](https://github.com/breierron/kriyastack/pull/25) | Merged; implements Issue #13 |
-| [PR #26](https://github.com/breierron/kriyastack/pull/26) | Open; implements Issue #15 |
+| [PR #26](https://github.com/breierron/kriyastack/pull/26) | Merged; implements Issue #15 |
 | [#5](https://github.com/breierron/kriyastack/issues/5) | Open; informational only |
 | [#9](https://github.com/breierron/kriyastack/issues/9) | Open; linked to PR #11 |
 | [#10](https://github.com/breierron/kriyastack/issues/10) | Closed; implemented by merged PR #22 |
 | [#12](https://github.com/breierron/kriyastack/issues/12) | Closed; implemented by merged PR #24 |
 | [#13](https://github.com/breierron/kriyastack/issues/13) | Closed; implemented by merged PR #25 |
 | [#14](https://github.com/breierron/kriyastack/issues/14) | Closed; implemented by merged PR #23 |
-| [#15](https://github.com/breierron/kriyastack/issues/15) | Open |
-| [#16](https://github.com/breierron/kriyastack/issues/16) | Open; blocked by #15 and #19 |
+| [#15](https://github.com/breierron/kriyastack/issues/15) | Closed; implemented by merged PR #26 |
+| [#16](https://github.com/breierron/kriyastack/issues/16) | Open; blocked by #19 |
 | [#17](https://github.com/breierron/kriyastack/issues/17) | Open; deferred security review |
 | [#18](https://github.com/breierron/kriyastack/issues/18) | Open; deferred workflow review |
-| [#19](https://github.com/breierron/kriyastack/issues/19) | Open; blocked by #15 |
-| [#20](https://github.com/breierron/kriyastack/issues/20) | Open; blocked by #15 and #19 |
+| [#19](https://github.com/breierron/kriyastack/issues/19) | Open; #15 prerequisite complete; requires Ron's approval |
+| [#20](https://github.com/breierron/kriyastack/issues/20) | Open; blocked by #19; #15 prerequisite complete |
 | [#21](https://github.com/breierron/kriyastack/issues/21) | Open; approval-gate workflow |
 
 ## Completion and cleanup
