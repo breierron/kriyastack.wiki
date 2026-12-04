@@ -34,17 +34,7 @@ Start by reviewing [#21 - Require Ron approval in Issue comments before agent ex
 
 ### 3. Resolve agent identity and activity
 
-- [ ] [#12 - Establish thematic personas and avatar identities](https://github.com/breierron/kriyastack/issues/12): Ron selects the human-role name and avatar direction in comments before implementation.
-
-<details>
-<summary>Recommended prompt for Issue #12</summary>
-
-```text
-Sutra, initiate Issue #12 and coordinate Dharma's review. Recommend a human-role name with meaning/context, distinct role personalities, and four coordinated abstract avatar concepts. Do not assume Ron's name or artwork choices. Do not have Karma edit the README, agent descriptions, or avatar assets until Ron explicitly approves the name and visual direction in this Issue's comments.
-If Ron requests linguistic or cultural context for a name, explicitly ask Vidya for bounded, source-cited research. Distinguish project metaphors from literal translations; Ron makes the final choice.
-```
-
-</details>
+- [x] [#12 - Establish thematic personas and avatar identities](https://github.com/breierron/kriyastack/issues/12): completed in merged [PR #24](https://github.com/breierron/kriyastack/pull/24); Issue #12 is closed.
 
 - [ ] [#13 - Show agent identities and activity in GitHub comments and the CLI](https://github.com/breierron/kriyastack/issues/13): start only after #12; use approved images and clear text fallbacks.
 
@@ -138,11 +128,12 @@ Sutra, initiate Issue #18 only after all listed blockers are complete and Ron ha
 | [PR #11](https://github.com/breierron/kriyastack/pull/11) | Merged; implements Issue #9 |
 | [PR #22](https://github.com/breierron/kriyastack/pull/22) | Merged; implements Issue #10 |
 | [PR #23](https://github.com/breierron/kriyastack/pull/23) | Merged; implements Issue #14 and adds Vidya |
+| [PR #24](https://github.com/breierron/kriyastack/pull/24) | Merged; implements Issue #12 |
 | [#5](https://github.com/breierron/kriyastack/issues/5) | Open; informational only |
 | [#9](https://github.com/breierron/kriyastack/issues/9) | Open; linked to PR #11 |
 | [#10](https://github.com/breierron/kriyastack/issues/10) | Closed; implemented by merged PR #22 |
-| [#12](https://github.com/breierron/kriyastack/issues/12) | Open; owner name/art approval needed |
-| [#13](https://github.com/breierron/kriyastack/issues/13) | Open; blocked by #12 |
+| [#12](https://github.com/breierron/kriyastack/issues/12) | Closed; implemented by merged PR #24 |
+| [#13](https://github.com/breierron/kriyastack/issues/13) | Open; #12 prerequisite complete; requires its own approval |
 | [#14](https://github.com/breierron/kriyastack/issues/14) | Closed; implemented by merged PR #23 |
 | [#15](https://github.com/breierron/kriyastack/issues/15) | Open |
 | [#16](https://github.com/breierron/kriyastack/issues/16) | Open; blocked by #15 and #19 |
