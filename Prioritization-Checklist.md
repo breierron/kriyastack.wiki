@@ -16,16 +16,16 @@ Start by reviewing [#21 - Require Ron approval in Issue comments before agent ex
 
 ### 1. Finish the active Strava PR
 
-- [ ] Review [PR #11 - feat: import Strava runs from CSV](https://github.com/breierron/kriyastack/pull/11), linked to [Issue #9](https://github.com/breierron/kriyastack/issues/9).
-- [ ] Check the current diff and run relevant tests; the last observed PR status was open, mergeable, with no review decision or status checks reported.
+- [x] Review [PR #11 - feat: import Strava runs from CSV](https://github.com/breierron/kriyastack/pull/11), linked to [Issue #9](https://github.com/breierron/kriyastack/issues/9).
+- [x] Check the current diff and run relevant tests; PR #11 was merged.
 - [ ] Request Dharma's review and record it on the Issue/PR as appropriate.
-- [ ] Ron decides whether to merge. Do not merge automatically.
+- [x] Ron decided to merge PR #11.
 
 <details>
 <summary>Recommended prompt for PR #11 / Issue #9</summary>
 
 ```text
-Dharma, review PR #11 against Issue #9's acceptance criteria. Inspect the current diff and relevant test results, then report any findings on the PR. Before making any changes, verify explicit Ron approval on Issue #9 and that its scope still matches the PR. Do not merge; leave the merge decision to Ron.
+Sutra, coordinate completion of PR #11 against Issue #9. PR #11 is merged, so verify the final diff and relevant test results and summarize any unresolved findings or follow-up work. Initiate Dharma for review only if Ron wants it recorded on the Issue/PR. Confirm Ron's explicit approval before any consequential change. Do not merge or change code without Ron's approval.
 ```
 
 </details>
@@ -38,7 +38,7 @@ Dharma, review PR #11 against Issue #9's acceptance criteria. Inspect the curren
 <summary>Recommended prompt for Issue #10</summary>
 
 ```text
-Karma, first verify that Ron explicitly approved Issue #10 in its comments. If not, stop after review and request approval. Once approved, implement only its criteria for recording Dharma's reviews and refinements on Issues. Keep review comments attributable, include no-change reviews, and run focused validation. Do not change unrelated workflows.
+Sutra, initiate work on Issue #10. First verify that Ron explicitly approved it in the Issue comments; if approval is missing, stop after review and request it. Once approved, coordinate Karma's implementation and Dharma's review. Implement only the criteria for recording Dharma's reviews and refinements on Issues, keep comments attributable, include no-change reviews, and run focused validation. Do not change unrelated workflows.
 ```
 
 </details>
@@ -49,7 +49,7 @@ Karma, first verify that Ron explicitly approved Issue #10 in its comments. If n
 <summary>Recommended prompt for Issue #14</summary>
 
 ```text
-Dharma, refine the research-agent role and supported invocation workflow in Issue #14. Verify how the current platform lets agents request research; do not promise unsupported automatic access. Keep “learning the stack” to task-relevant repository context and current documentation, not model training or assumed persistent memory. Any Wiki content must be a cited draft until Ron explicitly approves that draft in comments.
+Sutra, initiate Issue #14 and coordinate its refinement. Have Dharma define the research-agent role and supported invocation workflow. Verify how the current platform lets agents request research; do not promise unsupported automatic access. Keep “learning the stack” to task-relevant repository context and current documentation, not model training or assumed persistent memory. Keep Wiki content as a cited draft until Ron explicitly approves that draft in comments.
 ```
 
 </details>
@@ -62,7 +62,7 @@ Dharma, refine the research-agent role and supported invocation workflow in Issu
 <summary>Recommended prompt for Issue #12</summary>
 
 ```text
-Dharma, review Issue #12 and recommend a human-role name with meaning/context, distinct role personalities, and four coordinated abstract avatar concepts. Do not assume Ron's name or artwork choices. Karma must not edit the README, agent descriptions, or avatar assets until Ron explicitly approves the name and visual direction in this Issue's comments.
+Sutra, initiate Issue #12 and coordinate Dharma's review. Recommend a human-role name with meaning/context, distinct role personalities, and four coordinated abstract avatar concepts. Do not assume Ron's name or artwork choices. Do not have Karma edit the README, agent descriptions, or avatar assets until Ron explicitly approves the name and visual direction in this Issue's comments.
 ```
 
 </details>
@@ -73,7 +73,7 @@ Dharma, review Issue #12 and recommend a human-role name with meaning/context, d
 <summary>Recommended prompt for Issue #13</summary>
 
 ```text
-Before starting, verify #12 is complete and its avatar assets are approved and available, and verify Ron's explicit approval on Issue #13. Then implement only the agreed activity signals. Use approved images in comment bodies with role labels; keep the actual GitHub account author clear. Use text-first CLI indicators and never claim live status the workflow cannot observe. Do not add dependencies or application UI.
+Sutra, initiate Issue #13 only after verifying that #12 is complete, its avatar assets are approved and available, and Ron has explicitly approved Issue #13. Coordinate the implementation and review. Implement only the agreed activity signals. Use approved images in comment bodies with role labels; keep the actual GitHub account author clear. Use text-first CLI indicators and never claim live status the workflow cannot observe. Do not add dependencies or application UI.
 ```
 
 </details>
@@ -86,7 +86,7 @@ Before starting, verify #12 is complete and its avatar assets are approved and a
 <summary>Recommended prompt for Issue #15</summary>
 
 ```text
-Before implementation, verify Ron explicitly approved Issue #15 in its comments. Implement its backward-compatible planned/completed/imported workout models and toggleable table/calendar views. Keep dates optional for manual plans, record an editable actual completion date defaulting to today, preserve imported Strava fields, and keep undated legacy records discoverable without guessing dates. Ask Dharma to recommend whether a calendar library is needed; add none without Ron's approval. Run focused tests and preserve direct-open browser use.
+Sutra, initiate Issue #15. Before implementation, verify that Ron explicitly approved it in the Issue comments. Coordinate Karma's implementation and Dharma's review. Implement the backward-compatible planned/completed/imported workout models and toggleable table/calendar views. Keep dates optional for manual plans, record an editable actual completion date defaulting to today, preserve imported Strava fields, and keep undated legacy records discoverable without guessing dates. Have Dharma recommend whether a calendar library is needed; add none without Ron's approval. Run focused tests and preserve direct-open browser use.
 ```
 
 </details>
@@ -97,7 +97,7 @@ Before implementation, verify Ron explicitly approved Issue #15 in its comments.
 <summary>Recommended prompt for Issue #19</summary>
 
 ```text
-Do not start until #15 is complete and Ron explicitly approved Issue #19 in its comments. Add only the small workout service/repository boundary in the Issue, with local storage as the adapter. Preserve kriyaStack.activities.v1 records, imported Strava behavior, and direct-open browser usage. Do not add cloud storage or authentication. Run the focused compatibility tests.
+Sutra, initiate Issue #19 only after #15 is complete and Ron explicitly approved it in the Issue comments. Coordinate Karma's implementation and Dharma's design review. Add only the small workout service/repository boundary in the Issue, with local storage as the adapter. Preserve kriyaStack.activities.v1 records, imported Strava behavior, and direct-open browser usage. Do not add cloud storage or authentication. Run the focused compatibility tests.
 ```
 
 </details>
@@ -108,7 +108,7 @@ Do not start until #15 is complete and Ron explicitly approved Issue #19 in its 
 <summary>Recommended prompt for Issue #20</summary>
 
 ```text
-Do not start until #15 and #19 are complete and Ron explicitly approved Issue #20. First, Dharma should present sourced provider and architecture options, covering authentication, privacy/data region, migration, conflicts, offline behavior, export/deletion, and cost. Do not implement or choose a provider until Ron approves one in this Issue's comments. Never commit credentials or risk silent data loss.
+Sutra, initiate Issue #20 only after #15 and #19 are complete and Ron explicitly approved it. Have Dharma present sourced provider and architecture options covering authentication, privacy/data region, migration, conflicts, offline behavior, export/deletion, and cost. Do not initiate implementation or choose a provider until Ron approves one in this Issue's comments. Never commit credentials or risk silent data loss.
 ```
 
 </details>
@@ -119,7 +119,7 @@ Do not start until #15 and #19 are complete and Ron explicitly approved Issue #2
 <summary>Recommended prompt for Issue #16</summary>
 
 ```text
-Wait until #15 and #19 are complete and Ron explicitly approved Issue #16. Inspect the resulting code and identify only remaining UI/presentation boundaries that would materially improve maintainability. Do not duplicate the service/repository work in #19. If no separate UI refactor is justified, report that and recommend closing the Issue; otherwise make only the approved small refactor and preserve behavior.
+Sutra, initiate Issue #16 only after #15 and #19 are complete and Ron explicitly approved it. Inspect the resulting code and coordinate Dharma's assessment of remaining UI/presentation boundaries that would materially improve maintainability. Do not duplicate the service/repository work in #19. If no separate UI refactor is justified, report that and recommend closing the Issue; otherwise coordinate only the approved small refactor and preserve behavior.
 ```
 
 </details>
@@ -132,7 +132,7 @@ Wait until #15 and #19 are complete and Ron explicitly approved Issue #16. Inspe
 <summary>Recommended prompt for Issue #17</summary>
 
 ```text
-Use the dedicated security-review agent for Issue #17 only after all listed blockers are complete and Ron has explicitly approved the review in this Issue's comments. Review repository-controlled code and workflows only. Report confirmed findings with evidence, impact, severity, and mitigations; distinguish concerns from confirmed issues. Do not test unrelated targets or change/remediate code. Leave prioritization and follow-up approval to Ron.
+Sutra, initiate Issue #17 only after all listed blockers are complete and Ron has explicitly approved the review in this Issue's comments. Invoke the dedicated security-review agent for repository-controlled code and workflows. Report confirmed findings with evidence, impact, severity, and mitigations; distinguish concerns from confirmed issues. Do not test unrelated targets or change/remediate code. Leave prioritization and follow-up approval to Ron.
 ```
 
 </details>
@@ -143,7 +143,7 @@ Use the dedicated security-review agent for Issue #17 only after all listed bloc
 <summary>Recommended prompt for Issue #18</summary>
 
 ```text
-Dharma, review Issue #18 only after all listed blockers are complete and Ron has explicitly approved the review in comments. Use evidence from the completed Issues/PRs to assess agent boundaries, handoffs, approvals, research, attribution, and workflow friction. Report what worked, specific lessons, and prioritized small recommendations—including “no change needed” where appropriate. Do not edit files or change workflows; Ron decides what to adopt.
+Sutra, initiate Issue #18 only after all listed blockers are complete and Ron has explicitly approved the review in comments. Have Dharma use evidence from the completed Issues/PRs to assess agent boundaries, handoffs, approvals, research, attribution, and workflow friction. Report what worked, specific lessons, and prioritized small recommendations—including “no change needed” where appropriate. Do not edit files or change workflows; Ron decides what to adopt.
 ```
 
 </details>
@@ -156,7 +156,7 @@ Dharma, review Issue #18 only after all listed blockers are complete and Ron has
 
 | Item | Status / dependency |
 | --- | --- |
-| [PR #11](https://github.com/breierron/kriyastack/pull/11) | Open; implements Issue #9 |
+| [PR #11](https://github.com/breierron/kriyastack/pull/11) | Merged; implements Issue #9 |
 | [#5](https://github.com/breierron/kriyastack/issues/5) | Open; informational only |
 | [#9](https://github.com/breierron/kriyastack/issues/9) | Open; linked to PR #11 |
 | [#10](https://github.com/breierron/kriyastack/issues/10) | Open |
