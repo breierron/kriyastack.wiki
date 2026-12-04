@@ -36,16 +36,7 @@ Start by reviewing [#21 - Require Ron approval in Issue comments before agent ex
 
 - [x] [#12 - Establish thematic personas and avatar identities](https://github.com/breierron/kriyastack/issues/12): completed in merged [PR #24](https://github.com/breierron/kriyastack/pull/24); Issue #12 is closed.
 
-- [ ] [#13 - Show agent identities and activity in GitHub comments and the CLI](https://github.com/breierron/kriyastack/issues/13): start only after #12; use approved images and clear text fallbacks.
-
-<details>
-<summary>Recommended prompt for Issue #13</summary>
-
-```text
-Sutra, initiate Issue #13 only after verifying that #12 is complete, its avatar assets are approved and available, and Ron has explicitly approved Issue #13. If the agreed activity signals depend on current GitHub or Copilot CLI capabilities, explicitly delegate a bounded research question to Vidya and use cited findings; do not assume automatic status detection. Coordinate Karma's implementation and Dharma's rereview flow. Use approved images in comment bodies with role labels; keep the actual GitHub account author clear. Use text-first CLI indicators and never claim live status the workflow cannot observe. Do not add dependencies or application UI.
-```
-
-</details>
+- [x] [#13 - Show agent identities and activity in GitHub comments and the CLI](https://github.com/breierron/kriyastack/issues/13): completed in merged [PR #25](https://github.com/breierron/kriyastack/pull/25); Issue #13 is closed.
 
 ### 4. Deliver workout views, then storage foundations
 
@@ -129,11 +120,13 @@ Sutra, initiate Issue #18 only after all listed blockers are complete and Ron ha
 | [PR #22](https://github.com/breierron/kriyastack/pull/22) | Merged; implements Issue #10 |
 | [PR #23](https://github.com/breierron/kriyastack/pull/23) | Merged; implements Issue #14 and adds Vidya |
 | [PR #24](https://github.com/breierron/kriyastack/pull/24) | Merged; implements Issue #12 |
+| [PR #25](https://github.com/breierron/kriyastack/pull/25) | Merged; implements Issue #13 |
+| [PR #26](https://github.com/breierron/kriyastack/pull/26) | Open; implements Issue #15 |
 | [#5](https://github.com/breierron/kriyastack/issues/5) | Open; informational only |
 | [#9](https://github.com/breierron/kriyastack/issues/9) | Open; linked to PR #11 |
 | [#10](https://github.com/breierron/kriyastack/issues/10) | Closed; implemented by merged PR #22 |
 | [#12](https://github.com/breierron/kriyastack/issues/12) | Closed; implemented by merged PR #24 |
-| [#13](https://github.com/breierron/kriyastack/issues/13) | Open; #12 prerequisite complete; requires its own approval |
+| [#13](https://github.com/breierron/kriyastack/issues/13) | Closed; implemented by merged PR #25 |
 | [#14](https://github.com/breierron/kriyastack/issues/14) | Closed; implemented by merged PR #23 |
 | [#15](https://github.com/breierron/kriyastack/issues/15) | Open |
 | [#16](https://github.com/breierron/kriyastack/issues/16) | Open; blocked by #15 and #19 |
