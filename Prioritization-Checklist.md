@@ -8,12 +8,12 @@ Sutra coordinates the work and handoffs: Karma implements, Dharma reviews, and V
 
 **Issues:**
 
-- [ ] [#19 — Add a browser workout repository/service layer](https://github.com/breierron/kriyastack/issues/19)
-- [ ] [#21 — Require Ron approval in Issue comments before agent execution](https://github.com/breierron/kriyastack/issues/21)
+- [x] [#19 — Add a browser workout repository/service layer](https://github.com/breierron/kriyastack/issues/19) — closed; [PR #30](https://github.com/breierron/kriyastack/pull/30) merged.
+- [x] [#21 — Require Ron approval in Issue comments before agent execution](https://github.com/breierron/kriyastack/issues/21) — closed; [PR #28](https://github.com/breierron/kriyastack/pull/28) merged.
 
-These can proceed in parallel in separate worktrees once each has Ron's explicit approval. Keep #19 to the local-storage adapter; do not add cloud storage.
+Iteration 1 is complete. #19 retains a local-storage adapter; it does not add cloud storage.
 
-**Prompt:**
+**Completed iteration prompt:**
 
 ```text
 Sutra, start Iteration 1: #19 and #21. Verify each Issue has Ron's explicit scope approval; proceed only on approved Issues. Coordinate Karma's implementation and Dharma's review in separate worktrees. Keep #19 to the small local workout service/repository boundary and preserve existing records; do not add cloud storage. For #21, implement only its approved scope. Identify shared-file overlap and assign ownership before coding. Integrate the latest main before review, then present the PRs to me. Do not merge.
@@ -23,7 +23,7 @@ Sutra, start Iteration 1: #19 and #21. Verify each Issue has Ron's explicit scop
 
 **Issues:**
 
-- [ ] [#27 — Paginate the workout table](https://github.com/breierron/kriyastack/issues/27) — blocked by #19.
+- [ ] [#27 — Paginate the workout table](https://github.com/breierron/kriyastack/issues/27) — its #19 prerequisite is complete.
 - [ ] [#20 — Move workout persistence to cloud storage](https://github.com/breierron/kriyastack/issues/20) — research/design in this iteration; implementation only in Iteration 4 after Ron's decisions.
 
 Begin after Iteration 1 is merged and verify the required Issue approvals. #27 should paginate only the table client-side (25 rows); keep the calendar and unscheduled list complete. For #20, research and assess options only—no provider choice or cloud implementation until Ron decides authentication, migration, privacy, conflict, offline, export/deletion, and cost requirements.
@@ -38,7 +38,7 @@ Sutra, start Iteration 2 after Iteration 1 is merged: initiate approved work on 
 
 **Issue:**
 
-- [ ] [#16 — Modularize the browser workout view](https://github.com/breierron/kriyastack/issues/16) — blocked by #19 and #27.
+- [ ] [#16 — Modularize the browser workout view](https://github.com/breierron/kriyastack/issues/16) — #19 is complete; blocked by #27.
 
 Start after pagination is merged. Reassess the resulting code first; if no distinct, useful UI refactor remains, report that and recommend closing the Issue instead of creating unnecessary work.
 
@@ -76,3 +76,9 @@ Sutra, start the final review iteration after #16, #19, #20, #21, and #27 are co
 ## Parked, informational
 
 - [ ] [#5 — Track absence of an independent QA/test role](https://github.com/breierron/kriyastack/issues/5) remains open but is not on the implementation critical path. Ron can keep it for future consideration or close it; no work starts without his direction.
+
+## Recent related work
+
+- [x] [PR #29 — Add Vidya to the README role table](https://github.com/breierron/kriyastack/pull/29) merged, including the Vidya avatar.
+- [ ] [#31 — Add Vidya avatar to role presentation](https://github.com/breierron/kriyastack/issues/31) remains open despite the merged PR.
+- [ ] [#32 — Update Wiki checklist after Iteration 1 merges](https://github.com/breierron/kriyastack/issues/32) remains open.
