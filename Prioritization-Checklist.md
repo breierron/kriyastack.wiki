@@ -23,10 +23,10 @@ Sutra, start Iteration 1: #19 and #21. Verify each Issue has Ron's explicit scop
 
 **Issues:**
 
-- [ ] [#27 — Paginate the workout table](https://github.com/breierron/kriyastack/issues/27) — its #19 prerequisite is complete.
-- [ ] [#20 — Move workout persistence to cloud storage](https://github.com/breierron/kriyastack/issues/20) — research/design in this iteration; implementation only in Iteration 4 after Ron's decisions.
+- [x] [#27 — Paginate the workout table](https://github.com/breierron/kriyastack/issues/27) — closed; [PR #33](https://github.com/breierron/kriyastack/pull/33) merged.
+- [x] [#20 — Move workout persistence to cloud storage](https://github.com/breierron/kriyastack/issues/20) — research/design complete; implementation remains deferred to Iteration 4 after Ron's decisions.
 
-Begin after Iteration 1 is merged and verify the required Issue approvals. #27 should paginate only the table client-side (25 rows); keep the calendar and unscheduled list complete. For #20, research and assess options only—no provider choice or cloud implementation until Ron decides authentication, migration, privacy, conflict, offline, export/deletion, and cost requirements.
+Iteration 2 is complete. #27 paginates only the table client-side (25 rows); the calendar and unscheduled list remain complete. #20 research and tradeoff assessment are complete; no provider choice or cloud implementation has been made.
 
 **Prompt:**
 
