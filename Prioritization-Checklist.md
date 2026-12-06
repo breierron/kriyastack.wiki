@@ -38,9 +38,9 @@ Sutra, start Iteration 2 after Iteration 1 is merged: initiate approved work on 
 
 **Issue:**
 
-- [ ] [#16 — Modularize the browser workout view](https://github.com/breierron/kriyastack/issues/16) — #19 is complete; blocked by #27.
+- [x] [#16 — Modularize the browser workout view](https://github.com/breierron/kriyastack/issues/16) — closed; [PR #34](https://github.com/breierron/kriyastack/pull/34) merged.
 
-Start after pagination is merged. Reassess the resulting code first; if no distinct, useful UI refactor remains, report that and recommend closing the Issue instead of creating unnecessary work.
+Iteration 3 is complete. The Workouts presentation boundary was extracted into a view module; separate pages were not introduced because they were not yet justified.
 
 **Prompt:**
 
