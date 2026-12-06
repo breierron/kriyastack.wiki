@@ -1,0 +1,10 @@
+
+This document captures guidance for making the engineering stack reusable across projects without locking into one implementation too early.
+Goal: Create a reusable “engineering stack” that can be used by multiple repositories. Keep it flexible so agents and humans can decide the best packaging and delivery approach for each case.
+Guiding idea: Start with GitHub as the system of record, and use Google Cloud for artifact storage when packaging makes sense.
+What to reuse: Reuse shared engineering behavior, like workflows, scripts, skills, and prompts, separately from application code. Keep agent roles small, and push repeatable procedures into skills or scripts.
+Where it can come from: First, GitHub native reuse. Reusable GitHub Actions workflows in a central repo can be called from other repos and pinned to a tag, branch, or commit. Shared repositories can also be included as submodules, so multiple projects reuse one codebase and update it intentionally.
+Next, package-based reuse. GitHub Packages can host versioned packages for reuse. And if you’re using Google Cloud, Artifact Registry supports multiple formats, including generic artifacts, which are versioned and immutable. That works well for bundles of prompts, skills, scripts, or other resources.
+How to choose: Use reusable workflows for CI and policy. Use packages when you truly have a library or packaged component. Use Artifact Registry for versioned bundles that don’t fit a language-specific package format.
+Keep it flexible: Don’t decide everything now. Let agents like Dharma advise on security, access boundaries, and maintainability. Version your shared assets with tags or releases, and update consuming projects intentionally.
+That’s it. It’s a portable strategy, not a fixed blueprint, and it leaves space for your future design stack to evolve.
