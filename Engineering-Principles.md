@@ -15,7 +15,8 @@ do not authorize implementation, publication, approval, or merge.
 Wiki commit `0082f14`.
 
 Related publication: [Potential Futue Agent Additions](Potential-Futue-Agent-Additions),
-Issue [#70](https://github.com/breierron/kriyastack/issues/70).
+Issue [#70](https://github.com/breierron/kriyastack/issues/70), Wiki commit
+`08bae7e`.
 
 ## Table of contents
 

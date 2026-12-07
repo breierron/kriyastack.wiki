@@ -6,7 +6,7 @@ or policy decisions. Any role would require a separately bounded design,
 explicit human approval, and mechanical support before introduction.
 
 **Publication provenance:** Issue [#70](https://github.com/breierron/kriyastack/issues/70);
-Wiki commit `PENDING`.
+Wiki commit `08bae7e`.
 
 ## Shared boundaries
 
@@ -210,4 +210,3 @@ workflow is created.
 - [Evaluating Agent and Workflow Quality](Engineering-Principles-Agent-Workflow-Quality)
 - [Architecture Documents to Issues and Pull Requests](Engineering-Principles-Architecture-to-Issues-PRs)
 - [Role attribution and formal review limits](https://github.com/breierron/kriyastack/blob/main/docs/role-attribution.md)
-
