@@ -1,6 +1,6 @@
 # Kriya Stack Completion Roadmap
 
-> Roadmap snapshot: 2026-12-07. This page records sequencing and coordination guidance; it does not authorize application-code implementation. Issue #20 is design-complete, and the approved frontend and GCP increments are complete; the next planned work is the approved security review.
+> Roadmap snapshot: 2026-12-07. This page records sequencing and coordination guidance; it does not authorize application-code implementation. The frontend, GCP, navigation-control, wiki, and shared workflow-skill increments are complete. The next planned work is the approved security review, while the import bug remains unclassified.
 
 ## Current issue inventory
 
@@ -10,8 +10,7 @@
 - **#17** — Conduct a repository security review after planned work.
 - **#18** — Review agent roles and workflows using lessons learned.
 - **#20** — Move workout persistence to cloud storage. Planning and architecture are complete; implementation is not authorized by this Issue.
-- **#31** — Add Vidya avatar to role presentation. Acceptance criteria are verified against merged PR #29; ready for Ron's closure decision.
-- **#32** — Update Wiki checklist after Iteration 1 merges. The bounded update is published and verified; ready for Ron's closure decision.
+- **#40** — Received error trying to import runs. The failure is not yet classified; capture reproducible error, CSV, browser, and persistence details before implementation.
 
 ### Closed
 
@@ -29,6 +28,9 @@
 - **#27** — Paginate the workout table
 - **#35** — Implement frontend pages, navigation, and local workout CRUD; [PR #36](https://github.com/breierron/kriyastack/pull/36) merged.
 - **#37** — Implement personal GCP Parquet persistence; [PR #38](https://github.com/breierron/kriyastack/pull/38) merged.
+- **#39** — Fix list/calendar navigation controls; [PR #43](https://github.com/breierron/kriyastack/pull/43) merged.
+- **#41** — Create Engineering Principles wiki and initial subpages; published in the Wiki.
+- **#42** — Add shared GitHub Issue and PR lifecycle skills; [PR #44](https://github.com/breierron/kriyastack/pull/44) merged.
 
 ## Dependency diagram
 
@@ -41,23 +43,27 @@ flowchart TD
   I20["#20 approved architecture/design"] --> F["#35 frontend implementation"]
   I20 --> G["#37 GCP persistence"]
   F --> G
-  F --> S["#17 security review"]
-  G --> S
+  F --> I39["#39 navigation controls"]
+  G --> I39
+  I39 --> I41["#41 Engineering Principles Wiki"]
+  I41 --> I42["#42 workflow skills"]
+  I42 --> S["#17 security review"]
   I21["#21 approval gate"] -. governs .-> F
   I21 -. governs .-> G
   S --> R["#18 workflow retrospective"]
-  I31["#31 verify/close"] -. documentation .-> I32["#32 checklist update/close"]
+  I40["#40 import diagnosis"] -. independent .-> S
   I5["#5 QA gap"] -. deferred consideration .-> R
 ```
 
-The completed implementation path was **#15 → #19 → #27 → #16 → #35/#36 → #37/#38**. The next planned work is the security review; application persistence implementation is not being expanded in this roadmap step.
+The completed implementation path was **#15 → #19 → #27 → #16 → #35/#36 → #37/#38 → #39/#43 → #41 → #42/#44**. The next planned work is the security review; #40 remains an independent diagnosis track, and application persistence implementation is not being expanded in this roadmap step.
 
 ## Staged roadmap
 
-### 1. Documentation drift
+### 1. Documentation and workflow increments — complete
 
-- #31 has been verified against merged PR #29; its evidence is recorded and it is ready for Ron's closure decision.
-- #32's narrowly scoped Prioritization Checklist update has been published and verified; it is ready for Ron's closure decision.
+- #31 and #32 are closed after their evidence and documentation work were completed.
+- #41's Engineering Principles parent page and two subpages are published and linked.
+- #42's shared Issue and PR workflow skills are merged and include agent attribution guidance.
 - Keep #20’s architecture record aligned with the approved Wiki design. Issue #20 is design-complete but does not authorize implementation.
 
 ### 2. Frontend scooter increment — complete
@@ -90,13 +96,20 @@ Iceberg, Spark, databases, deployed browser authentication, multi-user support, 
 
 ### 4. Security review — #17 — next
 
-After the approved frontend and GCP increments are complete, invoke the dedicated security-review agent. Review repository-controlled application code, CSV import, browser persistence, ADC/helper boundaries, agent definitions, GitHub workflows, Wiki handling, and permission boundaries. The review must not modify code or configuration. Remediation requires separate approval and bounded work.
+The frontend, GCP, navigation-control, Wiki, and workflow-skill increments are now complete. Invoke the dedicated security-review agent next. Review repository-controlled application code, CSV import, browser persistence, ADC/helper boundaries, agent definitions, GitHub workflows, Wiki handling, attribution guidance, and permission boundaries. The review must not modify code or configuration. Remediation requires separate approval and bounded work.
 
 ### 5. Workflow retrospective — #18
 
 After implementation and the security review, conduct the evidence-based retrospective required by #18. Assess role boundaries, approval gates, handoffs, documentation freshness, and process friction. Recommendations remain advisory until Ron approves separate changes.
 
-### 6. QA gap — #5
+### 6. Import diagnosis — #40
+
+Capture the exact error, browser and console context, CSV header and encoding,
+and a minimal reproducer. Classify the failure as file reading, CSV parsing,
+browser behavior, or persistence before defining an implementation scope. Keep
+it separate from the security review and navigation-control fix.
+
+### 7. QA gap — #5
 
 Keep #5 open as a visible future decision. Do not design or create an independent QA agent unless Ron later approves a separate scope based on demonstrated need.
 
@@ -117,15 +130,16 @@ Keep #5 open as a visible future decision. Do not design or create an independen
 - **Cloud inconsistency:** publish immutable snapshots and update the current pointer with generation checking; make conflicts visible.
 - **Model drift:** preserve planned/completed separation, optional date semantics, stable IDs, imported metrics, provenance, and Strava deduplication.
 - **Scope expansion:** do not add frameworks, databases, offline queues, production recovery, Iceberg, Spark, or multi-user requirements without new approval.
-- **Documentation drift:** verify merged PRs and current repository state before closing #31 or #32.
+- **Documentation drift:** verify merged PRs, Wiki pages, and current repository state before closing or revising roadmap items.
 - **Overloaded increments:** keep frontend and GCP implementation Issues separate unless Ron explicitly chooses a combined scope.
 
 ## Completion and closure criteria
 
-- **#31:** all avatar files, manifest, README, Vidya guidance, provenance, and focused tests verified against PR #29; evidence is recorded for Ron's closure decision.
-- **#32:** checklist Wiki page updated only within its approved scope; stale dependencies corrected; no implementation started; evidence is recorded for Ron's closure decision.
 - **#35:** acceptance tests passed, direct-open behavior and stored data remained compatible, Dharma approved PR #36, and PR #36 merged.
 - **#37:** GCP adapter, local ADC boundary, snapshot/manifest protocol, migration safeguards, failure behavior, and focused tests were implemented in PR #38; Dharma approved the revised PR and PR #38 merged.
+- **#39:** list and calendar controls are visible and functional only in their intended views; regression tests passed; Dharma reviewed PR #43; and PR #43 merged.
+- **#41:** the approved Engineering Principles parent page and Clean Code and GCP Engineering subpages were published and linked.
+- **#42:** the two shared lifecycle skills, approval-gate guidance, and agent attribution convention were implemented and merged in PR #44.
 - **GCP implementation Issue:** adapter, helper boundary, snapshot/manifest protocol, migration safeguards, failure behavior, and focused tests satisfy the approved criteria; no credentials or unrelated architecture are introduced.
 - **#17:** security report posted with findings, evidence, severity, limitations, and no unapproved remediation.
 - **#18:** retrospective posted with observations separated from optional proposals.
