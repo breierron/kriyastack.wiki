@@ -18,6 +18,10 @@ Related publication: [Potential Futue Agent Additions](Potential-Futue-Agent-Add
 Issue [#70](https://github.com/breierron/kriyastack/issues/70), Wiki commit
 `08bae7e`.
 
+Related publication: [Agent Feedback Loops and Kanban Flow](Engineering-Principles-Agent-Feedback-Loops-Kanban-Flow),
+Issue [#71](https://github.com/breierron/kriyastack/issues/71); Wiki commit
+recorded after publication.
+
 ## Table of contents
 
 - [How to apply these principles](#how-to-apply-these-principles)
@@ -30,6 +34,7 @@ Issue [#70](https://github.com/breierron/kriyastack/issues/70), Wiki commit
   - [Evaluating Agent and Workflow Quality](Engineering-Principles-Agent-Workflow-Quality)
   - [Cost-Aware Agentic Workflows](Engineering-Principles-Cost-Aware-Agentic-Workflows)
   - [Architecture Documents to Issues and Pull Requests](Engineering-Principles-Architecture-to-Issues-PRs)
+  - [Agent Feedback Loops and Kanban Flow](Engineering-Principles-Agent-Feedback-Loops-Kanban-Flow)
 - [Potential Futue Agent Additions](Potential-Futue-Agent-Additions)
 - [Durable principles and local conventions](#durable-principles-and-local-conventions)
 - [Decision and exception record](#decision-and-exception-record)
@@ -87,6 +92,12 @@ How to control computational, financial, latency, and human-review costs.
 ### [Architecture Documents to Issues and Pull Requests](Engineering-Principles-Architecture-to-Issues-PRs)
 
 How architectural reasoning becomes bounded, approved, traceable delivery.
+
+### [Agent Feedback Loops and Kanban Flow](Engineering-Principles-Agent-Feedback-Loops-Kanban-Flow)
+
+How canonical GitHub records, bounded handoffs, response states, and visible
+flow discipline support agent feedback loops without turning policy into hard
+GitHub invariants.
 
 ## Durable principles and local conventions
 
