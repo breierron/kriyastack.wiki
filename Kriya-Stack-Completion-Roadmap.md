@@ -10,8 +10,8 @@
 - **#17** — Conduct a repository security review after planned work.
 - **#18** — Review agent roles and workflows using lessons learned.
 - **#20** — Move workout persistence to cloud storage. Planning and architecture are complete; implementation is not authorized by this Issue.
-- **#31** — Add Vidya avatar to role presentation. Verify merged PR #29 and close only when all acceptance criteria are confirmed.
-- **#32** — Update Wiki checklist after Iteration 1 merges. Publish the bounded checklist update, then close when verified.
+- **#31** — Add Vidya avatar to role presentation. Acceptance criteria are verified against merged PR #29; ready for Ron's closure decision.
+- **#32** — Update Wiki checklist after Iteration 1 merges. The bounded update is published and verified; ready for Ron's closure decision.
 
 ### Closed
 
