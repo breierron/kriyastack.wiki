@@ -14,6 +14,9 @@ do not authorize implementation, publication, approval, or merge.
 **Publication provenance:** Issue [#67](https://github.com/breierron/kriyastack/issues/67),
 Wiki commit `0082f14`.
 
+Related publication: [Potential Futue Agent Additions](Potential-Futue-Agent-Additions),
+Issue [#70](https://github.com/breierron/kriyastack/issues/70).
+
 ## Table of contents
 
 - [How to apply these principles](#how-to-apply-these-principles)
@@ -26,6 +29,7 @@ Wiki commit `0082f14`.
   - [Evaluating Agent and Workflow Quality](Engineering-Principles-Agent-Workflow-Quality)
   - [Cost-Aware Agentic Workflows](Engineering-Principles-Cost-Aware-Agentic-Workflows)
   - [Architecture Documents to Issues and Pull Requests](Engineering-Principles-Architecture-to-Issues-PRs)
+- [Potential Futue Agent Additions](Potential-Futue-Agent-Additions)
 - [Durable principles and local conventions](#durable-principles-and-local-conventions)
 - [Decision and exception record](#decision-and-exception-record)
 
