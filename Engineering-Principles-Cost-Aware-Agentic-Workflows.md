@@ -8,6 +8,9 @@ Cost awareness is part of workflow design, not an after-the-fact billing
 exercise. Before invoking an agent, define the smallest useful question or
 change, expected evidence, and stopping condition.
 
+The recommendations below are Kriya Stack local guidance. Product pricing,
+allowances, credits, multipliers, and budget behavior are time-sensitive.
+
 ## Practical guidance
 
 - Keep Issues and context focused.
@@ -45,10 +48,17 @@ configuration choices rather than durable architecture principles.
 
 ## Sources
 
-- [GitHub Copilot premium requests](https://docs.github.com/en/copilot/reference/copilot-billing/request-based-billing-legacy/github-copilot-premium-requests)
-- [GitHub billing and usage](https://docs.github.com/actions/concepts/billing-and-usage)
-- [Building effective agents](https://www.anthropic.com/research/building-effective-agents)
+- [GitHub Copilot billing and usage](https://docs.github.com/en/copilot/concepts/billing-and-usage)
+- [Models and pricing for GitHub Copilot](https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing)
+- [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents)
 
 Pricing, quotas, multipliers, and included usage must be rechecked before
 operational decisions.
+
+**Publication provenance:** Issue [#67](https://github.com/breierron/kriyastack/issues/67),
+Wiki commit `0082f14`.
+
+The Anthropic agent-building material contains useful general principles but
+also documents a changing tooling landscape; treat it as historical/contextual
+guidance and recheck current product behavior before relying on it.
 

@@ -8,6 +8,9 @@ Evaluate the complete agent-assisted workflow—not merely whether its final
 text sounds plausible. Quality includes the model, instructions, tools,
 repository context, human checkpoints, and resulting project record.
 
+The evaluation dimensions and local testing conventions below are Kriya Stack
+guidance, not universal scoring requirements.
+
 ## Evaluation dimensions
 
 - **Outcome correctness:** Did the work satisfy the Issue acceptance criteria?
@@ -54,5 +57,13 @@ methods remain future project decisions.
 ## Sources
 
 - [Demystifying evals for AI agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents)
-- [Building effective agents](https://www.anthropic.com/research/building-effective-agents)
+- [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents)
+- [OWASP Agentic AI Threats and Mitigations](https://genai.owasp.org/resource/agentic-ai-threats-and-mitigations/)
+
+The Anthropic agent-building material contains useful general principles but
+also documents a changing tooling landscape; treat it as historical/contextual
+guidance and recheck current product behavior before relying on it.
+
+**Publication provenance:** Issue [#67](https://github.com/breierron/kriyastack/issues/67),
+Wiki commit `0082f14`.
 

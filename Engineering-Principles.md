@@ -8,6 +8,12 @@ These pages are advisory internal development guidance. They do not replace
 Issue approval, role-specific agent guidance, or Ron's product, architecture,
 and merge authority.
 
+Published Wiki pages are records of documented guidance and provenance. They
+do not authorize implementation, publication, approval, or merge.
+
+**Publication provenance:** Issue [#67](https://github.com/breierron/kriyastack/issues/67),
+Wiki commit `0082f14`.
+
 ## Table of contents
 
 - [How to apply these principles](#how-to-apply-these-principles)

@@ -7,6 +7,10 @@
 Architecture documentation explains **why**. Issues and pull requests show
 **what was approved, changed, and validated**.
 
+This framing and the approval sequence are Kriya Stack local guidance. GitHub
+documentation supports the Issue and pull request capabilities but does not
+establish Ron's authority or the project's approval gate.
+
 ## The delivery path
 
 1. **Architecture note or decision draft:** state context, problem, options,
@@ -45,8 +49,10 @@ unless separately adopted.
 
 ## Sources
 
-- [Tracking your work with issues](https://docs.github.com/en/issues/tracking-your-work)
-- [About pull requests](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/about-pull-requests)
-- [Managing and standardizing pull requests](https://docs.github.com/en/pull-requests/reference/managing-and-standardizing-pull-requests)
+- [Tracking your work with issues](https://docs.github.com/en/issues/tracking-your-work-with-issues)
+- [About pull requests](https://docs.github.com/en/pull-requests/get-started/about-pull-requests)
 - [Kriya Stack README](https://github.com/breierron/kriyastack/blob/main/README.md)
+
+**Publication provenance:** Issue [#67](https://github.com/breierron/kriyastack/issues/67),
+Wiki commit `0082f14`.
 

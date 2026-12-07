@@ -7,10 +7,16 @@
 Kriya Stack should use layered knowledge so agents can distinguish current
 authority from helpful but unconfirmed context.
 
+The hierarchy below is Kriya Stack local governance. GitHub's support for
+custom instructions varies by client and feature, and instructions are not
+guaranteed to be followed.
+
 ## Knowledge layers
 
 1. **Authoritative project records:** current repository files, approved Issue
-   comments, pull requests, and published Wiki pages.
+   comments, pull requests, and published Wiki pages. Wiki pages are
+   authoritative records of documented guidance, but do not override
+   repository instructions, Issue approval, or Ron's authority.
 2. **Reusable repository guidance:** `README.md`, `docs/`, `.github/agents`,
    `.github/skills`, and applicable custom instructions.
 3. **Task context:** the current Issue, pull request, files, tests,
@@ -57,4 +63,7 @@ under the current project process.
 - [Custom instructions for GitHub Copilot](https://docs.github.com/en/copilot/concepts/prompting-and-context/custom-instructions)
 - [Customize Copilot for your project](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-copilot-overview)
 - [Role attribution guidance](https://github.com/breierron/kriyastack/blob/main/docs/role-attribution.md)
+
+**Publication provenance:** Issue [#67](https://github.com/breierron/kriyastack/issues/67),
+Wiki commit `0082f14`.
 

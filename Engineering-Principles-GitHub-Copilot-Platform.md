@@ -9,6 +9,10 @@ software. GitHub is the system of record for consequential work. Copilot and
 its agents are bounded collaborators that help people inspect context, refine
 work, research, implement approved changes, and prepare reviews.
 
+This platform and authority model is Kriya Stack local guidance. The cited
+GitHub documentation supports the capabilities described here but does not
+itself establish Kriya Stack's approval or merge rules.
+
 ## Traceable work
 
 A consequential change should be understandable from its GitHub record:
@@ -56,10 +60,13 @@ automatic Copilot review may be useful without being required.
 
 ## Sources
 
-- [Tracking your work with issues](https://docs.github.com/en/issues/tracking-your-work)
-- [About pull requests](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/about-pull-requests)
+- [Tracking your work with issues](https://docs.github.com/en/issues/tracking-your-work-with-issues)
+- [About pull requests](https://docs.github.com/en/pull-requests/get-started/about-pull-requests)
 - [Custom instructions for GitHub Copilot](https://docs.github.com/en/copilot/concepts/prompting-and-context/custom-instructions)
 - [Using GitHub Copilot code review](https://docs.github.com/en/copilot/how-tos/use-copilot-agents/use-code-review)
+
+**Publication provenance:** Issue [#67](https://github.com/breierron/kriyastack/issues/67),
+Wiki commit `0082f14`.
 
 These sources support the broad principles. Current product behavior and
 availability remain subject to GitHub plan and release changes.
