@@ -2,6 +2,8 @@
 
 > Roadmap snapshot: 2026-12-07. This page records sequencing and coordination guidance; it does not authorize application-code implementation. The frontend, GCP, navigation-control, wiki, and shared workflow-skill increments are complete. The next planned work is the approved security review, while the import bug remains unclassified.
 
+See the approved [Agentic Engineering Stack Transition Roadmap](Agentic-Engineering-Stack-Transition-Roadmap) for the path to separating the website repository from the reusable engineering-stack/plugin host.
+
 ## Current issue inventory
 
 ### Open
