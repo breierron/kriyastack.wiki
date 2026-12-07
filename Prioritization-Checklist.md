@@ -43,9 +43,9 @@ Issue #35 was separately approved, implemented in PR #36, reviewed by Dharma, an
 
 Cloud persistence, authentication, Wikidiary integration, frameworks, routers, and unrelated redesign remained outside this frontend increment.
 
-## Iteration 5 — Personal GCP persistence implementation — next
+## Iteration 5 — Personal GCP persistence implementation — complete
 
-After the frontend increment is complete, create a second separately approved implementation Issue for the personal prototype's GCP mode:
+Issue #37 was separately approved, implemented in PR #38, reviewed by Dharma, and merged. It delivered:
 
 - Local/GCP persistence selector;
 - local ADC helper boundary;
@@ -57,7 +57,7 @@ After the frontend increment is complete, create a second separately approved im
 
 This increment excludes deployed browser authentication, multi-user support, offline sync, automated recovery, Iceberg, Spark, databases, production monitoring, and Wikidiary integration.
 
-## Final review iteration
+## Final review iteration — next
 
 **Issues:**
 
@@ -78,4 +78,5 @@ Start after the planned implementation work is merged and both review Issues hav
 - [x] [PR #33 — Paginate the workout table](https://github.com/breierron/kriyastack/pull/33) merged; Issue #27 is complete.
 - [x] [PR #34 — Refactor Workouts presentation into view module](https://github.com/breierron/kriyastack/pull/34) merged; Issue #16 is complete.
 - [x] [PR #36 — Implement frontend navigation and local workout CRUD](https://github.com/breierron/kriyastack/pull/36) merged; Issue #35 is complete.
+- [x] [PR #38 — Implement local and GCP WorkoutRecord persistence](https://github.com/breierron/kriyastack/pull/38) merged; Issue #37 is complete.
 - [ ] [#32 — Update Wiki checklist after Iteration 1 merges](https://github.com/breierron/kriyastack/issues/32) is the bounded documentation update represented by this page revision and remains open pending Ron's closure decision.

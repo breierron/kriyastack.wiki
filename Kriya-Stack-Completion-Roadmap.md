@@ -1,6 +1,6 @@
 # Kriya Stack Completion Roadmap
 
-> Roadmap snapshot: 2026-12-07. This page records sequencing and coordination guidance; it does not authorize application-code implementation. Issue #20 is design-complete, and the approved frontend increment is complete; GCP implementation still requires a separately approved implementation Issue.
+> Roadmap snapshot: 2026-12-07. This page records sequencing and coordination guidance; it does not authorize application-code implementation. Issue #20 is design-complete, and the approved frontend and GCP increments are complete; the next planned work is the approved security review.
 
 ## Current issue inventory
 
@@ -28,6 +28,7 @@
 - **#21** — Require Ron approval in Issue comments before agent execution
 - **#27** — Paginate the workout table
 - **#35** — Implement frontend pages, navigation, and local workout CRUD; [PR #36](https://github.com/breierron/kriyastack/pull/36) merged.
+- **#37** — Implement personal GCP Parquet persistence; [PR #38](https://github.com/breierron/kriyastack/pull/38) merged.
 
 ## Dependency diagram
 
@@ -38,7 +39,7 @@ flowchart TD
   I19 --> I27["#27 pagination"]
   I27 --> I16["#16 presentation modularization"]
   I20["#20 approved architecture/design"] --> F["#35 frontend implementation"]
-  I20 --> G["GCP persistence implementation Issue"]
+  I20 --> G["#37 GCP persistence"]
   F --> G
   F --> S["#17 security review"]
   G --> S
@@ -49,7 +50,7 @@ flowchart TD
   I5["#5 QA gap"] -. deferred consideration .-> R
 ```
 
-The completed implementation path was **#15 → #19 → #27 → #16 → #35/#36**. The next implementation work should use the #19 service seam rather than reintroducing direct persistence access.
+The completed implementation path was **#15 → #19 → #27 → #16 → #35/#36 → #37/#38**. The next planned work is the security review; application persistence implementation is not being expanded in this roadmap step.
 
 ## Staged roadmap
 
@@ -72,9 +73,9 @@ Issue #35 was explicitly approved, implemented in PR #36, reviewed by Dharma, an
 
 Cloud persistence, authentication, frameworks, routers, Wikidiary integration, and unrelated refactors were excluded.
 
-### 3. GCP persistence increment — next
+### 3. GCP persistence increment — complete
 
-Create a separate implementation Issue, then obtain explicit approval in that Issue. Implement only the approved prototype architecture:
+Issue #37 was separately approved, implemented in PR #38, reviewed by Dharma, and merged. It delivered:
 
 - exactly `local` and `gcp` persistence modes;
 - local ADC helper boundary with no credentials in browser JavaScript or the repository;
@@ -87,7 +88,7 @@ Create a separate implementation Issue, then obtain explicit approval in that Is
 
 Iceberg, Spark, databases, deployed browser authentication, multi-user support, offline sync, production recovery, and Wikidiary remain deferred.
 
-### 4. Security review — #17
+### 4. Security review — #17 — next
 
 After the approved frontend and GCP increments are complete, invoke the dedicated security-review agent. Review repository-controlled application code, CSV import, browser persistence, ADC/helper boundaries, agent definitions, GitHub workflows, Wiki handling, and permission boundaries. The review must not modify code or configuration. Remediation requires separate approval and bounded work.
 
@@ -124,6 +125,7 @@ Keep #5 open as a visible future decision. Do not design or create an independen
 - **#31:** all avatar files, manifest, README, Vidya guidance, provenance, and focused tests verified against PR #29; evidence is recorded for Ron's closure decision.
 - **#32:** checklist Wiki page updated only within its approved scope; stale dependencies corrected; no implementation started; evidence is recorded for Ron's closure decision.
 - **#35:** acceptance tests passed, direct-open behavior and stored data remained compatible, Dharma approved PR #36, and PR #36 merged.
+- **#37:** GCP adapter, local ADC boundary, snapshot/manifest protocol, migration safeguards, failure behavior, and focused tests were implemented in PR #38; Dharma approved the revised PR and PR #38 merged.
 - **GCP implementation Issue:** adapter, helper boundary, snapshot/manifest protocol, migration safeguards, failure behavior, and focused tests satisfy the approved criteria; no credentials or unrelated architecture are introduced.
 - **#17:** security report posted with findings, evidence, severity, limitations, and no unapproved remediation.
 - **#18:** retrospective posted with observations separated from optional proposals.
@@ -144,17 +146,9 @@ Keep #5 open as a visible future decision. Do not design or create an independen
 
 The frontend implementation was approved, reviewed, and merged. No further prompt is required unless a bounded follow-up is identified.
 
-### Create the GCP implementation Issue
+### GCP implementation — completed in #37/#38
 
-> Sutra, draft a separate bounded implementation Issue for the approved GCP prototype architecture in Issue #20 and the Wiki. Include exactly `local` and `gcp` modes, the local ADC helper boundary, the approved bucket, versioned `WorkoutRecord`, immutable Parquet snapshots, manifest/current-pointer generation checking, JSON backup and validation, visible failures, no silent fallback, and no automatic Local Storage clearing. Exclude deployed authentication, multi-user support, offline sync, recovery services, Iceberg, Spark, databases, production monitoring, and Wikidiary integration. Do not implement anything; request Ron’s approval in the new Issue.
-
-### Approve the GCP implementation
-
-> Approved: proceed with the GCP implementation Issue’s scope and acceptance criteria exactly as written. Use only the approved personal prototype design. Do not expose ADC credentials to browser JavaScript, commit credentials, mutate unrelated bucket settings, or add deferred capabilities. Stop and request renewed approval if scope or architecture materially changes.
-
-### Review the GCP implementation
-
-> Sutra, route the approved GCP PR to Dharma for architecture review. Verify the adapter boundary, credential handling, snapshot/manifest consistency, generation-conflict behavior, migration backup and verification, failure visibility, Local Storage preservation, Strava invariants, and tests. Do not merge or authorize deployment. Keep requested changes within the approved Issue.
+The GCP implementation was approved, reviewed, and merged. No further prompt is required unless a bounded follow-up is identified.
 
 ### Run security review #17
 
