@@ -146,36 +146,39 @@ Keep #5 open as a visible future decision. Do not design or create an independen
 - **#5:** remains open until Ron approves a separate QA decision, or is explicitly closed as deferred by Ron.
 - Issues are closed only after acceptance criteria and merged-work evidence are verified; comments that merely suggest completion are not sufficient.
 
-## Copy/paste prompts for Ron to send to Sutra
+## Ron's remaining actions
 
-### Verify and close #31
+The completed work is already merged or published. To finish the remaining
+open Issues, follow this sequence:
 
-> Sutra, verify whether merged PR #29 satisfies every acceptance criterion in Issue #31: `assets/avatars/vidya.png`, manifest mapping, README and Vidya guidance, provenance, and focused tests. Do not modify code or PRs. If complete, report the evidence and prepare #31 for Ron’s closure decision. If incomplete, identify only the specific gap.
+1. **Run #17 - security review.** Ask Sutra to invoke the dedicated
+   security-review agent. The review should be read-only and cover application
+   data flows, CSV import, browser persistence, ADC and GCP boundaries, agent
+   definitions, GitHub workflows, Wiki handling, attribution guidance, and
+   permission boundaries. Review findings do not authorize remediation.
+2. **Decide on remediation.** For each confirmed security finding, approve a
+   separate, bounded Issue before code or configuration changes are made. If
+   there are no actionable findings, record that conclusion and close #17.
+3. **Complete #40 separately.** Add the exact import error, browser and console
+   context, CSV header and encoding, and a minimal reproducer. After the cause
+   is classified, approve a focused implementation Issue if a fix is needed.
+   Do not combine this work with the security review or persistence design.
+4. **Complete #18 after #17.** Ask Sutra to coordinate an evidence-based
+   workflow retrospective using the completed Issues, PRs, reviews, and
+   security findings. Approve any resulting agent or workflow changes in
+   separate Issues.
+5. **Decide the future of #20.** The architecture is documented, but
+   implementation is not authorized by #20. Either leave it as a design record
+   or create and approve a focused persistence implementation Issue with
+   acceptance criteria for the adapter, migration, backups, tests, and local
+   setup.
+6. **Decide the future of #5.** Keep the QA gap as a tracking item, or create
+   and approve a separate proposal if an independent QA role is now justified.
+   Do not create the role from #5's current scope.
+7. **Close Issues only after evidence.** Close each Issue after its acceptance
+   criteria, review outcome, and merged or published evidence are recorded.
 
-### Publish and close #32
+For any new implementation or Wiki publication, add an explicit approval
+comment to the same Issue before work begins:
 
-> Sutra, implement only the approved documentation scope in Issue #32: update the Prioritization Checklist Wiki page to reflect merged PRs #28, #29, #30, #33, and #34 and correct stale dependencies. Do not change code, start implementation, or close unrelated Issues. Verify the result and prepare #32 for closure.
-
-### Frontend implementation — completed in #35/#36
-
-The frontend implementation was approved, reviewed, and merged. No further prompt is required unless a bounded follow-up is identified.
-
-### GCP implementation — completed in #37/#38
-
-The GCP implementation was approved, reviewed, and merged. No further prompt is required unless a bounded follow-up is identified.
-
-### Run security review #17
-
-> Sutra, invoke the dedicated security-review agent for Issue #17 after the approved implementation work is complete. Review only repository-controlled application code, data flows, CSV import, browser persistence, ADC/helper boundaries, agent definitions, GitHub workflows, Wiki handling, and permission boundaries. Do not modify code or configuration. Report confirmed findings, risks, evidence, limitations, and separate remediation recommendations for Ron.
-
-### Run workflow retrospective #18
-
-> Sutra, coordinate the advisory retrospective in Issue #18 using evidence from the completed Issues, PRs, reviews, and security findings. Assess role boundaries, approval gates, handoffs, documentation freshness, and unnecessary process friction. Do not modify agents, code, Issues, or Wiki content. Separate observations from optional recommendations.
-
-### Close completed Issues
-
-> Sutra, perform a bounded completion audit for #20, #31, #32, and #35. Compare each acceptance criterion with the current repository, merged PRs, comments, and Wiki. Do not close an Issue based on assumption or stale comments. Report the evidence and identify which Issues are genuinely complete and ready for Ron’s closure decision.
-
-### Handle scope changes
-
-> Sutra, the proposed change materially affects the approved scope. Do not implement, publish, update a PR, or modify the repository. Summarize the changed outcome, acceptance criteria, dependencies, risks, and affected Issues. Request renewed explicit approval from Ron on the same relevant Issue before any consequential work continues.
+> Approved: proceed with the scope and acceptance criteria in this Issue.
