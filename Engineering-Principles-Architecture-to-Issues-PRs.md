@@ -31,6 +31,62 @@ Architecture documents should not silently become requirements. If scope,
 constraints, acceptance criteria, or implementation approach materially
 changes after approval, pause and obtain revised approval on the same Issue.
 
+## Boundary before extraction
+
+Before extracting code, define the intended repository, responsibility, and
+ownership boundaries. Inventory the relevant files, tests, dependencies,
+runtime assumptions, documentation, interfaces, and current owners before
+moving anything.
+
+Classify the inventory before implementing the transition. Keep
+classification, boundary approval, repository creation, migration, validation,
+plugin or runtime implementation, and deletion as separate decisions with
+separately visible scope.
+
+Preserve the evidence needed to review the decision: source links and file
+references, compatibility assumptions, migration risks, intentional breaks,
+unresolved ownership, and preservation decisions. Use non-destructive
+checkpoints—inventory, review, and validation—before destructive work.
+
+A research result or approved boundary is not extraction authorization. Require
+fresh approval for repository creation, migration, plugin implementation or
+runtime integration, and deletion. If scope, constraints, acceptance criteria,
+or implementation approach materially changes, obtain renewed approval on the
+same relevant Issue.
+
+This principle generalizes the approved extraction-boundary work in
+[#54](https://github.com/breierron/kriyastack/issues/54). It does not replace
+the existing delivery path or Kriya Stack's local approval authority.
+
+**Rationale and scope:** Issue [#54](https://github.com/breierron/kriyastack/issues/54)'s
+inventory preserved application boundaries, runtime and data assumptions,
+risks, links, and intentional-break decisions before any move. Its Dharma
+review separately emphasized exact manifests, ownership/runtime resolution,
+validation, and fresh approval. This research can run in parallel with
+[#55](https://github.com/breierron/kriyastack/issues/55) and
+[#56](https://github.com/breierron/kriyastack/issues/56) because it is
+advisory and non-destructive; it authorizes neither repository
+creation/migration in #55 nor plugin implementation in #56.
+
+**Overlap:** This supplements, rather than duplicates, the existing principles
+to record reasoning, link Issues/PRs, expose uncertainty, reconcile records
+with project state, and preserve human authority. GitHub Issues and PRs, the
+same-Issue approval gate, role names, and the `#53 → #54 → (#55/#56)` sequence
+are current Kriya Stack practices, not universal engineering laws.
+
+**Sources:** [Engineering Principles](https://github.com/breierron/kriyastack/wiki/Engineering-Principles),
+sections “How to apply these principles” and “Durable principles and local
+conventions”; [Architecture Documents to Issues and Pull Requests](https://github.com/breierron/kriyastack/wiki/Engineering-Principles-Architecture-to-Issues-PRs),
+sections “The delivery path” and “Durable principles”; [Issue #54](https://github.com/breierron/kriyastack/issues/54),
+Karma inventory and Dharma review; [Issue #55](https://github.com/breierron/kriyastack/issues/55);
+[Issue #56](https://github.com/breierron/kriyastack/issues/56); Google
+Engineering Practices, “Small CLs,”
+https://google.github.io/eng-practices/review/developer/small-cls.html
+(accessed 2026-12-07).
+
+Publication remains subject to Ron's separate approval on this Issue or an
+explicitly linked publication Issue.
+
 ## Durable principles
 
 - Record significant architectural reasoning and alternatives.
@@ -53,6 +109,6 @@ unless separately adopted.
 - [About pull requests](https://docs.github.com/en/pull-requests/get-started/about-pull-requests)
 - [Kriya Stack README](https://github.com/breierron/kriyastack/blob/main/README.md)
 
-**Publication provenance:** Issue [#67](https://github.com/breierron/kriyastack/issues/67),
-Wiki commit `0082f14`.
+**Publication provenance:** Issue [#69](https://github.com/breierron/kriyastack/issues/69);
+Wiki commit to be recorded after publication.
 
