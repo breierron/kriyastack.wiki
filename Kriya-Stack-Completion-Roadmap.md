@@ -154,3 +154,29 @@ For any new implementation or Wiki publication, add an explicit approval
 comment to the same Issue before work begins:
 
 > Approved: proceed with the scope and acceptance criteria in this Issue.
+## Documentation freshness checkpoint
+
+At two bounded review points, the responsible role checks this page against
+current sources:
+
+1. when work is completed or published that changes roadmap or status guidance;
+2. before this page is used for the next implementation handoff.
+
+The checkpoint records the review date and time in ISO 8601, the sources checked,
+and whether a material discrepancy needs a separate reconciliation Issue. **Sutra**
+records the checkpoint and coordinates any follow-up Issue; the implementing role
+supplies evidence from the completed work. Ron retains approval and merge
+authority.
+
+This is a dated record at a bounded review point, not a continuous monitor,
+project board, recurring ceremony, or duplicate of Issue #48's roadmap
+reconciliation.
+
+### Checkpoint record
+
+- **Reviewed:** 2026-12-07T21:36:04Z
+- **Sources:** the complete current Wiki; repository `main`; GitHub Issue #50;
+  and merged PR #63
+- **Result:** this page remains the #48 reconciliation baseline; the checkpoint
+  is appended without repeating its inventory or roadmap reconciliation.
+- **Responsible role:** Sutra
