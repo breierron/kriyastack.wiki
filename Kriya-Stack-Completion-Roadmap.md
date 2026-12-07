@@ -1,6 +1,6 @@
 # Kriya Stack Completion Roadmap
 
-> Roadmap snapshot: 2026-12-06. This page records sequencing and coordination guidance; it does not authorize application-code implementation. Issue #20 is design-complete, but implementation still requires a separately approved implementation Issue.
+> Roadmap snapshot: 2026-12-07. This page records sequencing and coordination guidance; it does not authorize application-code implementation. Issue #20 is design-complete, and the approved frontend increment is complete; GCP implementation still requires a separately approved implementation Issue.
 
 ## Current issue inventory
 
@@ -27,6 +27,7 @@
 - **#19** — Add a browser workout repository/service layer
 - **#21** — Require Ron approval in Issue comments before agent execution
 - **#27** — Paginate the workout table
+- **#35** — Implement frontend pages, navigation, and local workout CRUD; [PR #36](https://github.com/breierron/kriyastack/pull/36) merged.
 
 ## Dependency diagram
 
@@ -36,7 +37,7 @@ flowchart TD
   I15["#15 table/calendar and model"] --> I19["#19 service boundary"]
   I19 --> I27["#27 pagination"]
   I27 --> I16["#16 presentation modularization"]
-  I20["#20 approved architecture/design"] --> F["Frontend implementation Issue"]
+  I20["#20 approved architecture/design"] --> F["#35 frontend implementation"]
   I20 --> G["GCP persistence implementation Issue"]
   F --> G
   F --> S["#17 security review"]
@@ -48,19 +49,19 @@ flowchart TD
   I5["#5 QA gap"] -. deferred consideration .-> R
 ```
 
-The completed implementation path was **#15 → #19 → #27 → #16**. The next implementation work should use the #19 service seam rather than reintroducing direct persistence access.
+The completed implementation path was **#15 → #19 → #27 → #16 → #35/#36**. The next implementation work should use the #19 service seam rather than reintroducing direct persistence access.
 
 ## Staged roadmap
 
 ### 1. Documentation drift
 
-- Verify whether merged PR #29 satisfies #31, including the Vidya PNG, manifest, README, agent guidance, provenance, and tests. Close #31 only after evidence confirms completion.
-- Publish the narrowly scoped Prioritization Checklist update required by #32, correcting stale dependencies and recording merged PRs. Do not start implementation or close unrelated Issues.
+- #31 has been verified against merged PR #29; its evidence is recorded and it is ready for Ron's closure decision.
+- #32's narrowly scoped Prioritization Checklist update has been published and verified; it is ready for Ron's closure decision.
 - Keep #20’s architecture record aligned with the approved Wiki design. Issue #20 is design-complete but does not authorize implementation.
 
-### 2. Frontend scooter increment
+### 2. Frontend scooter increment — complete
 
-Create a new implementation Issue, then obtain explicit approval in that Issue. Keep the scope to:
+Issue #35 was explicitly approved, implemented in PR #36, reviewed by Dharma, and merged. The completed scope was:
 
 - clear Plan, Record, Workouts, and Import pages or page sections;
 - common navigation;
@@ -69,9 +70,9 @@ Create a new implementation Issue, then obtain explicit approval in that Issue. 
 - preservation of direct-open behavior, existing data, accessibility, and the #19 service boundary;
 - focused regression tests.
 
-Exclude cloud persistence, authentication, frameworks, routers, Wikidiary integration, and unrelated refactors.
+Cloud persistence, authentication, frameworks, routers, Wikidiary integration, and unrelated refactors were excluded.
 
-### 3. GCP persistence increment
+### 3. GCP persistence increment — next
 
 Create a separate implementation Issue, then obtain explicit approval in that Issue. Implement only the approved prototype architecture:
 
@@ -120,9 +121,9 @@ Keep #5 open as a visible future decision. Do not design or create an independen
 
 ## Completion and closure criteria
 
-- **#31:** all avatar files, manifest, README, Vidya guidance, provenance, and focused tests verified against PR #29.
-- **#32:** checklist Wiki page updated only within its approved scope; stale dependencies corrected; no implementation started.
-- **Frontend implementation Issue:** acceptance tests pass, direct-open behavior and stored data remain compatible, Dharma reviews the PR, and Ron decides whether to merge.
+- **#31:** all avatar files, manifest, README, Vidya guidance, provenance, and focused tests verified against PR #29; evidence is recorded for Ron's closure decision.
+- **#32:** checklist Wiki page updated only within its approved scope; stale dependencies corrected; no implementation started; evidence is recorded for Ron's closure decision.
+- **#35:** acceptance tests passed, direct-open behavior and stored data remained compatible, Dharma approved PR #36, and PR #36 merged.
 - **GCP implementation Issue:** adapter, helper boundary, snapshot/manifest protocol, migration safeguards, failure behavior, and focused tests satisfy the approved criteria; no credentials or unrelated architecture are introduced.
 - **#17:** security report posted with findings, evidence, severity, limitations, and no unapproved remediation.
 - **#18:** retrospective posted with observations separated from optional proposals.
@@ -139,17 +140,9 @@ Keep #5 open as a visible future decision. Do not design or create an independen
 
 > Sutra, implement only the approved documentation scope in Issue #32: update the Prioritization Checklist Wiki page to reflect merged PRs #28, #29, #30, #33, and #34 and correct stale dependencies. Do not change code, start implementation, or close unrelated Issues. Verify the result and prepare #32 for closure.
 
-### Create the frontend implementation Issue
+### Frontend implementation — completed in #35/#36
 
-> Sutra, draft a bounded implementation Issue from the approved frontend scope in Issue #20 and this roadmap: common navigation, clear Plan/Record/Workouts/Import pages or sections, edit one workout, delete one workout, and a distinct “Delete all test data” action. Preserve direct-open operation, the #19 service boundary, accessibility, and focused tests. Exclude cloud persistence, authentication, frameworks, routers, Wikidiary, and unrelated refactors. Do not implement anything; request Ron’s approval in the new Issue.
-
-### Approve the frontend implementation
-
-> Approved: proceed with the frontend implementation Issue’s scope and acceptance criteria exactly as written. Do not expand the scope. Preserve direct-open behavior, existing data, and the service boundary. After implementation, run focused tests, update the PR, and request Dharma review. Ron retains merge authority.
-
-### Review the frontend implementation
-
-> Sutra, route the approved frontend PR to Dharma for architecture review. Verify scope discipline, service-boundary preservation, data compatibility, accessibility, deletion safety, and focused tests. Do not merge. Keep requested changes bounded to the approved Issue.
+The frontend implementation was approved, reviewed, and merged. No further prompt is required unless a bounded follow-up is identified.
 
 ### Create the GCP implementation Issue
 
@@ -173,7 +166,7 @@ Keep #5 open as a visible future decision. Do not design or create an independen
 
 ### Close completed Issues
 
-> Sutra, perform a bounded completion audit for #20, #31, and #32. Compare each acceptance criterion with the current repository, merged PRs, comments, and Wiki. Do not close an Issue based on assumption or stale comments. Report the evidence and identify which Issues are genuinely complete and ready for Ron’s closure decision.
+> Sutra, perform a bounded completion audit for #20, #31, #32, and #35. Compare each acceptance criterion with the current repository, merged PRs, comments, and Wiki. Do not close an Issue based on assumption or stale comments. Report the evidence and identify which Issues are genuinely complete and ready for Ron’s closure decision.
 
 ### Handle scope changes
 

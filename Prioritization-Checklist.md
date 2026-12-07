@@ -4,7 +4,7 @@ This checklist covers every currently open Issue and groups work into approval-g
 
 Sutra coordinates the work and handoffs: Karma implements, Dharma reviews, and Vidya provides cited research when needed. For parallel work, use separate worktrees, assign ownership of any shared files, and integrate the latest `main` before review. Sutra presents PRs for Ron's review and never merges them.
 
-This update reflects merged PRs #28, #29, #30, #33, and #34. It is documentation only; it does not start an iteration or authorize implementation.
+This update reflects merged PRs #28, #29, #30, #33, #34, and #36. It is documentation only; it does not start an iteration or authorize implementation.
 
 ## Iteration 1 — Local foundation and approval workflow
 
@@ -32,18 +32,18 @@ Iteration 2 is complete. #27 paginates only the table client-side; the calendar 
 
 Iteration 3 is complete. The Workouts presentation boundary was extracted into a view module. The later page/navigation work belongs to a separately approved implementation scope; it is not retroactively part of #16.
 
-## Iteration 4 — Initial frontend implementation
+## Iteration 4 — Initial frontend implementation — complete
 
-The next implementation increment should be created as a new, separately approved Issue derived from #20 and the current architecture Wiki. It should cover only:
+Issue #35 was separately approved, implemented in PR #36, reviewed by Dharma, and merged. It covered only:
 
 - clear frontend pages and common navigation;
 - editing and deleting individual workout records;
 - a clearly separated **Delete all test data** development action;
 - preservation of direct-open behavior, Local Storage mode, and the existing service boundary.
 
-Cloud persistence, authentication, Wikidiary integration, frameworks, routers, and unrelated redesign remain outside this frontend increment.
+Cloud persistence, authentication, Wikidiary integration, frameworks, routers, and unrelated redesign remained outside this frontend increment.
 
-## Iteration 5 — Personal GCP persistence implementation
+## Iteration 5 — Personal GCP persistence implementation — next
 
 After the frontend increment is complete, create a second separately approved implementation Issue for the personal prototype's GCP mode:
 
@@ -77,4 +77,5 @@ Start after the planned implementation work is merged and both review Issues hav
 - [x] [PR #30 — Add local browser workout service](https://github.com/breierron/kriyastack/pull/30) merged; Issue #19 is complete.
 - [x] [PR #33 — Paginate the workout table](https://github.com/breierron/kriyastack/pull/33) merged; Issue #27 is complete.
 - [x] [PR #34 — Refactor Workouts presentation into view module](https://github.com/breierron/kriyastack/pull/34) merged; Issue #16 is complete.
+- [x] [PR #36 — Implement frontend navigation and local workout CRUD](https://github.com/breierron/kriyastack/pull/36) merged; Issue #35 is complete.
 - [ ] [#32 — Update Wiki checklist after Iteration 1 merges](https://github.com/breierron/kriyastack/issues/32) is the bounded documentation update represented by this page revision and remains open pending Ron's closure decision.
