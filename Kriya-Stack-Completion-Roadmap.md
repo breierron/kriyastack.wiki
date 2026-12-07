@@ -2,10 +2,10 @@
 
 <img src="https://raw.githubusercontent.com/breierron/kriyastack/main/assets/avatars/karma.png" width="96" alt="Karma: four ascending colored steps linked by a rising teal path."> **Karma**
 
-> **Roadmap snapshot: 2026-12-07.** This page records sequencing and
+> **Roadmap snapshot: 2026-12-07T21:22:00Z.** This page records sequencing and
 > coordination guidance; it does not authorize application-code
 > implementation. It was reconciled against the GitHub Issues, pull requests,
-> repository state, and current Wiki on 2026-12-07.
+> repository state, and current Wiki at the exact snapshot timestamp above.
 
 See the approved [Agentic Engineering Stack Transition Roadmap](Agentic-Engineering-Stack-Transition-Roadmap) for the path to separating the website repository from the reusable engineering-stack/plugin host.
 
@@ -27,20 +27,22 @@ See the approved [Agentic Engineering Stack Transition Roadmap](Agentic-Engineer
 - **#57** — Validate the extracted application against the plugin contract.
 - **#58** — Remove migrated application code; destructive and separately gated.
 - **#59** — Reconcile application Issues after extraction.
-- **#60** — Define the future persistence implementation scope.
 
 ### Closed Issues
 
 The closed Issues are **#4, #5, #7, #9, #10, #12, #13, #14, #15, #16,
 #17, #18, #19, #20, #21, #27, #31, #32, #35, #37, #39, #41, #42, #45, #46,
-and #61**. Issue #20 is historical architecture context; #61 published the
-transition roadmap.
+#60, and #61**. Issue #5 is closed tracking work; #20 is historical
+architecture context; #60 records future persistence scope; and #61 published
+the transition roadmap.
 
 ### Pull requests
 
-The listed pull requests are all merged: **#6, #8, #11, #22, #23, #24, #25,
-#26, #28, #29, #30, #33, #34, #36, #38, #43, #44, and #47**. No open pull
-requests were present in the snapshot.
+At the exact snapshot timestamp, the listed pull requests were all merged:
+**#6, #8, #11, #22, #23, #24, #25, #26, #28, #29, #30, #33, #34, #36, #38,
+#43, #44, and #47**. PR **#62** was opened at 2026-12-07T21:23:07Z and PR
+**#63** at 2026-12-07T21:23:23Z, both after this snapshot. They are later
+workflow activity, not omissions from the reconciled inventory.
 
 ## Dependency diagram
 
@@ -54,17 +56,19 @@ flowchart TD
   C --> E["#57 extracted-app validation"]
   D --> E
   E --> F["#58 destructive removal<br/>separate approval"]
-  F --> G["#59 application-Issue reconciliation"]
-  G --> H["#60 future persistence scope"]
+  F -->   G["#59 application-Issue reconciliation"]
+  G -. historical planning context .-> H["#60 closed persistence scope"]
   I["#40 import diagnosis"] -. independent evidence .-> G
   Q["#5 QA gap"] -. future decision .-> R
 ```
 
 The completed implementation path is **#15 → #19 → #27 → #16 → #35/#36 →
-#37/#38 → #39/#43 → #41 → #42/#44**. The workflow/documentation tracks
-**#48-#52** are independent but must serialize shared-file ownership. The
-repository-boundary sequence is **#53 → #54 → (#55 and #56) → #57 → #58 →
-#59 → #60**. Issue #40 remains an independent evidence-gathering track.
+#37/#38 → #39/#43 → #41 → #42/#44**. The workflow/documentation tracks **#48-#52** are independent but must
+serialize shared-file ownership. The repository-boundary sequence is **#53 →
+#54 → (#55 and #56) → #57 → #58 → #59**. Issue #60 is closed planning context;
+any persistence implementation requires a new, separately approved Issue in
+the owning repository. Issue #40 remains an independent evidence-gathering
+track.
 
 ## Staged roadmap and remaining actions
 
@@ -93,7 +97,8 @@ accepted.
 ### 4. Extraction, reconciliation, and persistence decisions
 
 After #57, #58 requires separate approval for destructive removal, followed by
-#59's ownership reconciliation. Use #60 for future persistence work in the
+#59's ownership reconciliation. Issue #60's future persistence scope is
+closed; implementation still requires a new, separately approved Issue in the
 repository that owns the website. Closing #20 did not authorize new
 persistence implementation.
 
@@ -101,8 +106,8 @@ persistence implementation.
 
 Capture the exact error, browser and console context, CSV header and encoding,
 and a minimal reproducer for #40 before defining a fix. Keep #40 separate from
-security review and repository extraction. Keep #5 open as a visible future
-decision; it does not authorize an independent QA role.
+security review and repository extraction. Issue #5 is closed tracking work;
+any future QA proposal requires a new Issue with its own explicit approval.
 
 ## Approval gates and scope controls
 
@@ -115,7 +120,7 @@ decision; it does not authorize an independent QA role.
 - If scope, constraints, or acceptance criteria materially change, stop and
   obtain renewed approval on that Issue.
 - Approval of #48 authorizes this documentation reconciliation only. It does
-  not authorize #49, #50, #51, #52, application implementation, agent or
+  not authorize #49, #50, #51, #52,   application implementation, agent or
   workflow changes, credentials, deployment, security remediation,
   repository extraction, or destructive deletion.
 - Ron retains product, architecture, publication, approval, and merge
@@ -139,9 +144,10 @@ security-remediation change is authorized by this page.
 ## Snapshot source and limitations
 
 The snapshot source is the GitHub repository's Issues and pull requests,
-repository `main` state, and the complete current Wiki read on **2026-12-07**.
-GitHub state can change after publication. The repository PR for this
-reconciliation records implementation evidence; the Wiki page is the
+repository `main` state, and the complete current Wiki read at
+**2026-12-07T21:22:00Z**. PRs #62 and #63 were created afterward and are
+explained above. GitHub state can change after publication. The repository PR
+for this reconciliation records implementation evidence; the Wiki page is the
 published roadmap source.
 
 For any new implementation or Wiki publication, add an explicit approval
