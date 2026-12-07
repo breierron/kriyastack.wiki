@@ -20,7 +20,7 @@ Issue [#70](https://github.com/breierron/kriyastack/issues/70), Wiki commit
 
 Related publication: [Agent Feedback Loops and Kanban Flow](Engineering-Principles-Agent-Feedback-Loops-Kanban-Flow),
 Issue [#71](https://github.com/breierron/kriyastack/issues/71); Wiki commit
-recorded after publication.
+`8621723`.
 
 ## Table of contents
 
