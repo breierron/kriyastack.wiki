@@ -14,6 +14,7 @@ and merge authority.
 - Principle pages
   - [Clean Code](Engineering-Principles-Clean-Code)
   - [Best Practices in GCP Engineering](Engineering-Principles-GCP-Engineering)
+  - [Agentic Engineering Stacks](Engineering-Principles-Agentic-Engineering-Stacks)
 - [Durable principles and local conventions](#durable-principles-and-local-conventions)
 - [Decision and exception record](#decision-and-exception-record)
 
