@@ -110,5 +110,5 @@ unless separately adopted.
 - [Kriya Stack README](https://github.com/breierron/kriyastack/blob/main/README.md)
 
 **Publication provenance:** Issue [#69](https://github.com/breierron/kriyastack/issues/69);
-Wiki commit to be recorded after publication.
+Wiki commit `4af5117`.
 
