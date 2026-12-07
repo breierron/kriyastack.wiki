@@ -1,69 +1,12 @@
-<img src="https://raw.githubusercontent.com/breierron/kriyastack/main/assets/avatars/vidya.png" width="48" alt="Vidya: a teal magnifying glass and evidence diamonds above an open book."> **Vidya**
+# Legacy Wiki compatibility — Kriya Stack — Engineering Principles — Agent Knowledge
 
-# Agent Knowledge Architecture
+> **Status:** Compatibility stub
+> **Scope:** Preserves the pre-#77 Wiki URL while navigation moves to the canonical flat tree.
+> **Recorded:** 2026-12-07
+> **Provenance:** Replaced in the Issue #77 Wiki reorganization; the full record is retained at the canonical page.
 
-**Status:** Advisory internal engineering guidance
+This page is retained so existing bookmarks, Issue links, and provenance references have a compatibility path. GitHub Wiki redirect behavior is not assumed.
 
-Kriya Stack should use layered knowledge so agents can distinguish current
-authority from helpful but unconfirmed context.
+Canonical page: [Kriya Stack — Engineering Principles — Agent Knowledge](11-Kriya-Stack-Engineering-Principles-Agent-Knowledge)
 
-The hierarchy below is Kriya Stack local governance. GitHub's support for
-custom instructions varies by client and feature, and instructions are not
-guaranteed to be followed.
-
-## Knowledge layers
-
-1. **Authoritative project records:** current repository files, approved Issue
-   comments, pull requests, and published Wiki pages. Wiki pages are
-   authoritative records of documented guidance, but do not override
-   repository instructions, Issue approval, or Ron's authority.
-2. **Reusable repository guidance:** `README.md`, `docs/`, `.github/agents`,
-   `.github/skills`, and applicable custom instructions.
-3. **Task context:** the current Issue, pull request, files, tests,
-   constraints, and explicit user request.
-4. **External evidence:** current official documentation, standards, and other
-   clearly identified sources.
-5. **Agent output:** research, recommendations, summaries, and drafts that
-   remain advisory until accepted into an authoritative record.
-
-Agents should resolve conflicts by checking the current authoritative record.
-Memory, prior summaries, and handoffs are leads rather than proof. Guidance
-should be specific enough to guide work without silently governing unrelated
-tasks.
-
-## Durable and contextual knowledge
-
-Durable principles include approval, security, separation of concerns,
-evidence, and review. Context-dependent practices include current agent names,
-file paths, test commands, model choices, pricing, and product features.
-Keeping those categories distinct reduces stale guidance and makes updates
-safer.
-
-Agent knowledge must not leak internal workflow assumptions into the
-application. Application behavior must not be inferred from agent instructions
-unless the repository explicitly documents that connection.
-
-## Durable principles
-
-- Authority depends on source and currentness, not agent confidence.
-- Preserve provenance and uncertainty.
-- Prefer small, composable knowledge layers.
-- Keep internal development guidance separate from product behavior.
-- Update stale guidance when the underlying project changes.
-
-## Context-dependent practices
-
-`README.md` provides project orientation, `.github/agents` defines role
-behavior, `.github/skills` provides reusable workflow guidance, and Ron's
-explicit same-Issue approval authorizes bounded implementation or publication
-under the current project process.
-
-## Sources
-
-- [Custom instructions for GitHub Copilot](https://docs.github.com/en/copilot/concepts/prompting-and-context/custom-instructions)
-- [Customize Copilot for your project](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-copilot-overview)
-- [Role attribution guidance](https://github.com/breierron/kriyastack/blob/main/docs/role-attribution.md)
-
-**Publication provenance:** Issue [#67](https://github.com/breierron/kriyastack/issues/67),
-Wiki commit `0082f14`.
-
+This stub does not delete or rewrite the historical record and does not establish new guidance.

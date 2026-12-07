@@ -1,64 +1,12 @@
-<img src="https://raw.githubusercontent.com/breierron/kriyastack/main/assets/avatars/vidya.png" width="48" alt="Vidya: a teal magnifying glass and evidence diamonds above an open book."> **Vidya**
+# Legacy Wiki compatibility — Kriya Stack — Engineering Principles — Cost-Aware Workflows
 
-# Cost-Aware Agentic Workflows
+> **Status:** Compatibility stub
+> **Scope:** Preserves the pre-#77 Wiki URL while navigation moves to the canonical flat tree.
+> **Recorded:** 2026-12-07
+> **Provenance:** Replaced in the Issue #77 Wiki reorganization; the full record is retained at the canonical page.
 
-**Status:** Advisory internal engineering guidance
+This page is retained so existing bookmarks, Issue links, and provenance references have a compatibility path. GitHub Wiki redirect behavior is not assumed.
 
-Cost awareness is part of workflow design, not an after-the-fact billing
-exercise. Before invoking an agent, define the smallest useful question or
-change, expected evidence, and stopping condition.
+Canonical page: [Kriya Stack — Engineering Principles — Cost-Aware Workflows](16-Kriya-Stack-Engineering-Principles-Cost-Aware-Workflows)
 
-The recommendations below are Kriya Stack local guidance. Product pricing,
-allowances, credits, multipliers, and budget behavior are time-sensitive.
-
-## Practical guidance
-
-- Keep Issues and context focused.
-- Search the repository before broad external research.
-- Use small, composable tasks.
-- Prefer deterministic tools and tests where they are sufficient.
-- Use lower-cost capability for routine work when quality is adequate.
-- Escalate to stronger models or deeper workflows only when difficulty or risk
-  warrants it.
-- Set explicit iteration, time, and tool-call limits.
-- Require human checkpoints before consequential actions.
-
-Measure more than monetary cost: latency, premium requests, tool usage,
-retries, review effort, and rework. A cheaper workflow that creates unsafe or
-low-quality output is not cost-effective.
-
-Budgets and limits should fail safely by stopping or requesting human
-direction, never by silently broadening scope. Cost controls must not bypass
-approval, security review, validation, or merge authority.
-
-## Durable principles
-
-- Optimize total value, not model price alone.
-- Bound work before execution.
-- Escalate capability only when justified.
-- Measure retries, rework, latency, and human effort.
-- Set stopping conditions and safe failure behavior.
-- Never trade required approval or validation for lower cost.
-
-## Context-dependent practices
-
-Copilot allowances, model multipliers, budgets, quotas, and billing categories
-vary by plan and date. Exact model-routing policies and budgets should remain
-configuration choices rather than durable architecture principles.
-
-## Sources
-
-- [GitHub Copilot billing and usage](https://docs.github.com/en/copilot/concepts/billing-and-usage)
-- [Models and pricing for GitHub Copilot](https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing)
-- [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents)
-
-Pricing, quotas, multipliers, and included usage must be rechecked before
-operational decisions.
-
-**Publication provenance:** Issue [#67](https://github.com/breierron/kriyastack/issues/67),
-Wiki commit `0082f14`.
-
-The Anthropic agent-building material contains useful general principles but
-also documents a changing tooling landscape; treat it as historical/contextual
-guidance and recheck current product behavior before relying on it.
-
+This stub does not delete or rewrite the historical record and does not establish new guidance.
