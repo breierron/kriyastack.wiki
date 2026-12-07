@@ -6,195 +6,171 @@
 implementation, repository creation, code deletion, or publication of future
 work.
 
-## Destination
+## The destination
 
 Kriya Stack becomes the reusable agentic engineering stack and plugin host.
-The website/application moves to a separate repository. The two repositories
-must have explicit ownership and integration boundaries.
+The website/application moves to a separate repository.
+
+The simple path is:
+
+```text
+1. Improve the workflow
+2. Define what belongs in each repository
+3. Create the website repository
+4. Define and test the plugin contract
+5. Validate the extracted application
+6. Remove the migrated application code from Kriya Stack
+7. Reconcile remaining application Issues
+8. Decide future persistence work in the application repository
+```
 
 Ron retains product, architecture, publication, approval, and merge authority.
 Sutra coordinates, Dharma reviews, Karma implements approved work, and Vidya
 provides bounded research.
 
-## Current state
+## Current open Issues
 
-Completed foundations include:
+These are the only currently open Issues:
 
-- browser application, local CRUD, and GCP persistence prototype;
-- navigation-control regression fix;
-- Engineering Principles Wiki pages;
-- shared Issue and pull-request lifecycle skills;
-- agent attribution guidance;
-- read-only security review and security-awareness guidance;
-- workflow retrospective.
+| Step | Issue | What it does | Status |
+|---|---|---|---|
+| A | [#48](https://github.com/breierron/kriyastack/issues/48) | Refresh the Completion Roadmap | Ready for Ron approval |
+| A | [#49](https://github.com/breierron/kriyastack/issues/49) | Add the handoff/PR evidence checklist | Ready for Ron approval |
+| A | [#50](https://github.com/breierron/kriyastack/issues/50) | Add documentation freshness checkpoint | Ready for Ron approval |
+| A | [#51](https://github.com/breierron/kriyastack/issues/51) | Centralize role-attribution limitations | Ready for Ron approval |
+| A | [#52](https://github.com/breierron/kriyastack/issues/52) | Add retrospective/decision-record skill | Ready for Ron approval |
+| B | [#53](https://github.com/breierron/kriyastack/issues/53) | Define target architecture | Ready for Ron approval |
+| B | [#54](https://github.com/breierron/kriyastack/issues/54) | Inventory extraction boundary | Ready for Ron approval |
+| C | [#55](https://github.com/breierron/kriyastack/issues/55) | Create website repository | Waits for #53 and #54 |
+| C | [#56](https://github.com/breierron/kriyastack/issues/56) | Define plugin contract | Waits for #53 and #54 |
+| D | [#57](https://github.com/breierron/kriyastack/issues/57) | Validate extracted application | Waits for #55 and #56 |
+| E | [#58](https://github.com/breierron/kriyastack/issues/58) | Remove migrated application code | Destructive; waits for #57 and separate approval |
+| E | [#59](https://github.com/breierron/kriyastack/issues/59) | Reconcile application Issues | Waits for extraction validation |
+| F | [#60](https://github.com/breierron/kriyastack/issues/60) | Define future persistence scope | Separate application decision |
+| Independent | [#40](https://github.com/breierron/kriyastack/issues/40) | Diagnose import failure | Not ready; needs evidence |
 
-Still open or planned:
+Issue [#20](https://github.com/breierron/kriyastack/issues/20) is closed. Its
+design remains historical context; future persistence planning is now #60.
+Issue #61 created this roadmap and is complete.
 
-- [#20](https://github.com/breierron/kriyastack/issues/20) - future persistence implementation scope;
-- [#40](https://github.com/breierron/kriyastack/issues/40) - unresolved import diagnosis;
-- [#48](https://github.com/breierron/kriyastack/issues/48) - roadmap refresh;
-- [#49](https://github.com/breierron/kriyastack/issues/49) - handoff and PR evidence checklist;
-- [#50](https://github.com/breierron/kriyastack/issues/50) - documentation freshness checkpoint;
-- [#51](https://github.com/breierron/kriyastack/issues/51) - centralized attribution guidance;
-- [#52](https://github.com/breierron/kriyastack/issues/52) - retrospective and decision-record skill.
+## Exactly what happens next
 
-Transition Issues:
+### Step 1 - Approve the workflow improvements
 
-- [#53](https://github.com/breierron/kriyastack/issues/53) - target architecture;
-- [#54](https://github.com/breierron/kriyastack/issues/54) - extraction boundary;
-- [#55](https://github.com/breierron/kriyastack/issues/55) - new website repository;
-- [#56](https://github.com/breierron/kriyastack/issues/56) - plugin contract;
-- [#57](https://github.com/breierron/kriyastack/issues/57) - extracted-application validation;
-- [#58](https://github.com/breierron/kriyastack/issues/58) - removal of migrated application code;
-- [#59](https://github.com/breierron/kriyastack/issues/59) - application-Issue reconciliation;
-- [#60](https://github.com/breierron/kriyastack/issues/60) - next persistence scope;
-- [#61](https://github.com/breierron/kriyastack/issues/61) - this roadmap.
+Review and approve **#48, #49, #50, #51, and #52** if you want the workflow
+improvements implemented. These are independent guidance/documentation tracks,
+but shared README, skill, agent, and test files must have explicit ownership
+and be serialized.
 
-## Phases and gates
+### Step 2 - Approve the repository boundary
 
-### Phase 1 - Stabilize the workflow foundation
+Approve **#53** first, then **#54**.
 
-Complete the approved follow-ups #48, #49, #50, #51, and #52. Keep changes
-small, reviewable, and separate where they touch shared files. The goal is a
-current roadmap, concise evidence capture, freshness checks, clear attribution,
-and a reusable retrospective skill.
+- **#53** decides what Kriya Stack is responsible for.
+- **#54** lists the application files, tests, dependencies, runtime
+  assumptions, and ownership that will move or remain.
 
-### Phase 2 - Approve the target boundary
+Do not create or move the website repository before these decisions are
+accepted.
 
-Complete #53 and #54 before creating or moving repositories.
+### Step 3 - Create the website repository and plugin contract
 
-- #53 defines Kriya Stack as the engineering-stack/plugin host.
-- #54 inventories application files, tests, dependencies, runtime assumptions,
-  and ownership.
+After #53 and #54 are accepted, approve **#55 and #56**.
 
-Required gate: Ron approves the target architecture and extraction manifest.
+- **#55** creates the destination website repository.
+- **#56** defines how that repository consumes Kriya Stack skills, agents,
+  attribution, and lifecycle guidance.
 
-### Phase 3 - Create and specify the application boundary
+These can be planned in parallel, but they must not move application files
+until the contract and destination are accepted.
 
-Complete #55 and #56.
+### Step 4 - Validate the extracted application
 
-- #55 creates the separate website repository with approved ownership,
-  documentation, tests, and history strategy.
-- #56 defines the smallest plugin contract for consuming roles, skills,
-  lifecycle guidance, attribution, and review conventions.
+Approve and complete **#57**. It must use named fixtures, expected outputs,
+compatibility cases, exact commands, and pass/fail evidence.
 
-Required gate: Ron approves repository details and the plugin contract before
-application migration.
+Do not delete application code until you accept this validation evidence.
 
-### Phase 4 - Validate before deletion
+### Step 5 - Remove and reconcile
 
-Complete #57 using named fixtures, expected outputs, pass/fail evidence,
-compatibility cases, and exact validation commands.
+After #57 is accepted:
 
-Required gate: Ron accepts the validation evidence before any application code
-is removed from Kriya Stack.
+1. Approve **#58** separately for the destructive removal.
+2. Use its deletion manifest, dry run, clean-tree check, backup, rollback plan,
+   narrow deletion, and post-removal validation.
+3. Complete **#59** to reconcile #20, #40, and any application ownership changes.
 
-### Phase 5 - Remove and reconcile
+### Step 6 - Decide future persistence
 
-Complete #58, then #59.
+Use **#60** to define persistence work in the repository that owns the website.
+The three security concerns must be marked **addressed**, **deferred**, or
+**unaffected**. Closing #20 did not authorize new persistence implementation.
 
-- #58 requires an approved deletion manifest, dry run, clean-tree check,
-  recovery backup, rollback plan, narrow deletion, and post-removal validation.
-- #59 reassesses #20 and #40 and transfers, closes, or recreates application
-  work without silently changing acceptance criteria.
+### Independent track - #40
 
-Required gate: Ron explicitly approves the destructive removal after validation.
+#40 can gather diagnostic evidence at any time, but it is not ready for a fix.
+Capture the exact error, browser/console context, CSV header/encoding, and a
+minimal reproducer. Decide whether the eventual fix belongs in the extracted
+website repository.
 
-### Phase 6 - Decide future application work
+## What Ron must approve
 
-Use #60 to define persistence work in the repository that owns the application
-after extraction. Treat browser storage privacy, snapshot authenticity, and
-ADC/runtime permissions as explicit **addressed**, **deferred**, or
-**unaffected** decisions. Do not treat the current #20 design Issue as
-implementation authorization.
+Approve each Issue separately on GitHub. Approval of one step does not approve
+the next step.
 
-## Safe parallel work
+Required approvals:
 
-These tracks may run in parallel only when file ownership is disjoint:
+1. #48-#52 for workflow improvements;
+2. #53 target architecture;
+3. #54 extraction boundary;
+4. #55 destination repository details;
+5. #56 plugin contract;
+6. #57 validation evidence;
+7. #58 destructive removal after validation;
+8. #59 Issue reconciliation;
+9. #60 future persistence scope.
 
-- research and diagnostic evidence for #40;
-- #49, #51, and #52 when they do not edit the same README, skills, agent files,
-  or tests;
-- architecture research for #53 and extraction inventory for #54;
-- planning for #55 and #56 before application files are moved.
+Use this wording when appropriate:
 
-These tracks must be serialized:
+> Approved: proceed with the scope and acceptance criteria in this Issue.
 
-- #48 and #50 when both update the Completion Roadmap;
-- any two PRs touching the same README, skill, agent guidance, test, or Wiki
-  page;
-- application extraction and application bug fixes before repository ownership
-  is decided;
-- #57 validation, #58 deletion, and #59 reconciliation;
-- persistence implementation and repository separation before #54 is approved.
+For #58, approve only after #57's evidence is complete. Any credential,
+IAM, migration, security remediation, deployment, or deletion change requires
+its own explicit scope.
+
+## Safe parallelism
+
+Parallel work is allowed only with disjoint files and clear ownership:
+
+- #48, #49, #50, #51, and #52 can be planned together, but shared files must
+  be assigned to one PR at a time.
+- #53 and #54 can be researched in parallel, but #54 depends on the decisions
+  in #53.
+- #55 and #56 can be planned in parallel after #53 and #54.
+- #40 evidence gathering can happen independently.
+
+Serialize:
+
+- #48 before #50 if both touch the Completion Roadmap;
+- #57 before #58;
+- #58 before final #59 reconciliation;
+- repository extraction before application bug fixes whose ownership is unclear;
+- persistence implementation before the repository boundary is decided.
 
 Multiple PRs are useful only when their boundaries are genuinely independent.
-Parallel PRs must not be used to bypass review, approval, or ownership
-decisions.
+They must not bypass approval, review, or merge decisions.
 
-## Delivery loop
+## Delivery loop for every implementation Issue
 
-1. Refine one bounded Issue.
-2. Resolve design questions and dependencies.
-3. Obtain Ron's explicit approval on that same Issue.
-4. Assign one implementation track with clear file ownership.
-5. Implement the smallest useful change.
-6. Run focused validation and report limitations honestly.
-7. Open a PR linked to the Issue.
-8. Dharma reviews the actual PR; Karma addresses bounded findings.
+1. Read the complete current Wiki.
+2. Verify the Issue scope and Ron's same-Issue approval.
+3. Confirm dependencies and file ownership.
+4. Implement only the approved scope.
+5. Run focused validation and report limitations.
+6. Open one PR linked to the Issue.
+7. Dharma reviews the actual diff.
+8. Karma addresses bounded findings on the same PR.
 9. Ron makes the final merge decision.
 10. Reconcile the roadmap and close the Issue only after evidence.
 
-## Prompts for future iterations
-
-These prompts are examples, not authorization. They must be used only after
-the relevant Issue has been reviewed and explicitly approved by Ron.
-
-### Start a bounded planning track
-
-> Review the approved Issue, read the complete current Wiki and relevant
-> repository guidance, identify dependencies and file ownership, and return a
-> bounded implementation plan. Do not modify files or create a PR until the
-> approval and scope are verified.
-
-### Start implementation
-
-> Implement only the approved scope in this Issue. Read the complete current
-> Wiki first, preserve role and security boundaries, run focused validation,
-> report limitations, and open one PR linked to the Issue. Do not merge.
-
-### Review a PR
-
-> Review the actual PR diff against the approved Issue and current Wiki. Check
-> scope, tests, security statuses, attribution, approval evidence, and
-> unrelated changes. Record a plain-language Dharma conclusion. Do not merge.
-
-### Extract the application
-
-> Execute only the approved extraction boundary. Verify the destination
-> repository, deletion manifest, backup, clean-tree state, and validation
-> evidence before removing anything. Stop and report if any boundary is
-> ambiguous.
-
-### Close a completed Issue
-
-> Compare every acceptance criterion with current repository, Wiki, Issue,
-> PR, and validation evidence. Close only when the evidence is complete; list
-> any follow-up Issues separately.
-
-## Required decisions from Ron
-
-Before transition implementation begins, Ron must approve:
-
-1. #53 target architecture;
-2. #54 extraction boundary;
-3. #55 new repository details;
-4. #56 plugin contract;
-5. #57 validation evidence;
-6. #58 destructive removal after validation;
-7. #59 application-Issue reconciliation;
-8. #60 future persistence scope.
-
-Approval of one phase does not authorize later phases. Security remediation,
-credentials, IAM changes, deployment, migration, deletion, and production
-operations each require their own explicit scope.
+Prompts may help start a step, but prompts never authorize work by themselves.
