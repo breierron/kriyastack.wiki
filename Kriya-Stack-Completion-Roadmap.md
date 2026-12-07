@@ -1,184 +1,148 @@
 # Kriya Stack Completion Roadmap
 
-> Roadmap snapshot: 2026-12-07. This page records sequencing and coordination guidance; it does not authorize application-code implementation. The frontend, GCP, navigation-control, wiki, and shared workflow-skill increments are complete. The next planned work is the approved security review, while the import bug remains unclassified.
+<img src="https://raw.githubusercontent.com/breierron/kriyastack/main/assets/avatars/karma.png" width="96" alt="Karma: four ascending colored steps linked by a rising teal path."> **Karma**
+
+> **Roadmap snapshot: 2026-12-07.** This page records sequencing and
+> coordination guidance; it does not authorize application-code
+> implementation. It was reconciled against the GitHub Issues, pull requests,
+> repository state, and current Wiki on 2026-12-07.
 
 See the approved [Agentic Engineering Stack Transition Roadmap](Agentic-Engineering-Stack-Transition-Roadmap) for the path to separating the website repository from the reusable engineering-stack/plugin host.
 
-## Current issue inventory
+## Current GitHub inventory
 
-### Open
+### Open Issues
 
-- **#5** — Track absence of an independent QA/test role. This is a visible future gap, not an approved role design or implementation.
-- **#17** — Conduct a repository security review after planned work.
-- **#18** — Review agent roles and workflows using lessons learned.
-- **#20** — Move workout persistence to cloud storage. Planning and architecture are complete; implementation is not authorized by this Issue.
-- **#40** — Received error trying to import runs. The failure is not yet classified; capture reproducible error, CSV, browser, and persistence details before implementation.
+- **#40** — Diagnose the import failure; evidence is still required.
+- **#48** — Refresh this Completion Roadmap; this reconciliation.
+- **#49** — Add the implementation handoff and PR evidence checklist.
+- **#50** — Define a documentation freshness checkpoint; not implemented in
+  this reconciliation.
+- **#51** — Centralize GitHub role-attribution limitations.
+- **#52** — Add a retrospective and decision-record skill.
+- **#53** — Define the target architecture.
+- **#54** — Inventory and approve the extraction boundary.
+- **#55** — Create the separate website repository.
+- **#56** — Define the plugin contract.
+- **#57** — Validate the extracted application against the plugin contract.
+- **#58** — Remove migrated application code; destructive and separately gated.
+- **#59** — Reconcile application Issues after extraction.
+- **#60** — Define the future persistence implementation scope.
 
-### Closed
+### Closed Issues
 
-- **#4** — Sutra workflow coordination guidance
-- **#7** — Persist agent review conversations on pull requests
-- **#9** — Import Strava runs from an exported CSV
-- **#10** — Record Dharma reviews and refinements on Issues
-- **#12** — Establish thematic personas and avatar identities
-- **#13** — Show agent identities and activity in GitHub comments and the CLI
-- **#14** — Add a documentation research agent
-- **#15** — Add toggleable table and calendar views for workouts
-- **#16** — Modularize the browser workout view after table/calendar support
-- **#19** — Add a browser workout repository/service layer
-- **#21** — Require Ron approval in Issue comments before agent execution
-- **#27** — Paginate the workout table
-- **#35** — Implement frontend pages, navigation, and local workout CRUD; [PR #36](https://github.com/breierron/kriyastack/pull/36) merged.
-- **#37** — Implement personal GCP Parquet persistence; [PR #38](https://github.com/breierron/kriyastack/pull/38) merged.
-- **#39** — Fix list/calendar navigation controls; [PR #43](https://github.com/breierron/kriyastack/pull/43) merged.
-- **#41** — Create Engineering Principles wiki and initial subpages; published in the Wiki.
-- **#42** — Add shared GitHub Issue and PR lifecycle skills; [PR #44](https://github.com/breierron/kriyastack/pull/44) merged.
+The closed Issues are **#4, #5, #7, #9, #10, #12, #13, #14, #15, #16,
+#17, #18, #19, #20, #21, #27, #31, #32, #35, #37, #39, #41, #42, #45, #46,
+and #61**. Issue #20 is historical architecture context; #61 published the
+transition roadmap.
+
+### Pull requests
+
+The listed pull requests are all merged: **#6, #8, #11, #22, #23, #24, #25,
+#26, #28, #29, #30, #33, #34, #36, #38, #43, #44, and #47**. No open pull
+requests were present in the snapshot.
 
 ## Dependency diagram
 
 ```mermaid
 flowchart TD
-  I12["#12 identities and avatars"] --> I13["#13 presentation"]
-  I15["#15 table/calendar and model"] --> I19["#19 service boundary"]
-  I19 --> I27["#27 pagination"]
-  I27 --> I16["#16 presentation modularization"]
-  I20["#20 approved architecture/design"] --> F["#35 frontend implementation"]
-  I20 --> G["#37 GCP persistence"]
-  F --> G
-  F --> I39["#39 navigation controls"]
-  G --> I39
-  I39 --> I41["#41 Engineering Principles Wiki"]
-  I41 --> I42["#42 workflow skills"]
-  I42 --> S["#17 security review"]
-  I21["#21 approval gate"] -. governs .-> F
-  I21 -. governs .-> G
-  S --> R["#18 workflow retrospective"]
-  I40["#40 import diagnosis"] -. independent .-> S
-  I5["#5 QA gap"] -. deferred consideration .-> R
+  W["#48-#52 workflow/documentation tracks"] --> A["Ron approves each Issue separately"]
+  A --> R["Reconcile shared guidance one track at a time"]
+  X["#53 target architecture"] --> B["#54 extraction boundary"]
+  B --> C["#55 website repository"]
+  B --> D["#56 plugin contract"]
+  C --> E["#57 extracted-app validation"]
+  D --> E
+  E --> F["#58 destructive removal<br/>separate approval"]
+  F --> G["#59 application-Issue reconciliation"]
+  G --> H["#60 future persistence scope"]
+  I["#40 import diagnosis"] -. independent evidence .-> G
+  Q["#5 QA gap"] -. future decision .-> R
 ```
 
-The completed implementation path was **#15 → #19 → #27 → #16 → #35/#36 → #37/#38 → #39/#43 → #41 → #42/#44**. The next planned work is the security review; #40 remains an independent diagnosis track, and application persistence implementation is not being expanded in this roadmap step.
+The completed implementation path is **#15 → #19 → #27 → #16 → #35/#36 →
+#37/#38 → #39/#43 → #41 → #42/#44**. The workflow/documentation tracks
+**#48-#52** are independent but must serialize shared-file ownership. The
+repository-boundary sequence is **#53 → #54 → (#55 and #56) → #57 → #58 →
+#59 → #60**. Issue #40 remains an independent evidence-gathering track.
 
-## Staged roadmap
+## Staged roadmap and remaining actions
 
-### 1. Documentation and workflow increments — complete
+### 1. Completed implementation and workflow increments
 
-- #31 and #32 are closed after their evidence and documentation work were completed.
-- #41's Engineering Principles parent page and two subpages are published and linked.
-- #42's shared Issue and PR workflow skills are merged and include agent attribution guidance.
-- Keep #20’s architecture record aligned with the approved Wiki design. Issue #20 is design-complete but does not authorize implementation.
+The frontend, local service, GCP persistence, navigation controls, Engineering
+Principles Wiki, and shared lifecycle skills are complete and represented by
+the merged PRs listed above. The security review (#17) is also closed; its
+three medium-severity concerns remain owner decisions or separate remediation
+work, not authorization.
 
-### 2. Frontend scooter increment — complete
+### 2. Workflow and documentation tracks — approved individually, not implied
 
-Issue #35 was explicitly approved, implemented in PR #36, reviewed by Dharma, and merged. The completed scope was:
+Review **#49, #50, #51, and #52** separately after #48. This page records the
+current state but does not implement those Issues. In particular, #50's
+freshness checkpoint is deliberately excluded from this PR and remains a
+separate approved scope.
 
-- clear Plan, Record, Workouts, and Import pages or page sections;
-- common navigation;
-- editing and deleting one workout;
-- a clearly separated **Delete all test data** development action;
-- preservation of direct-open behavior, existing data, accessibility, and the #19 service boundary;
-- focused regression tests.
+### 3. Repository-boundary planning
 
-Cloud persistence, authentication, frameworks, routers, Wikidiary integration, and unrelated refactors were excluded.
+Approve and complete **#53**, then **#54**, before creating or moving the
+website repository. After those decisions, **#55** and **#56** may be planned
+in parallel. Do not remove application code until #57's validation evidence is
+accepted.
 
-### 3. GCP persistence increment — complete
+### 4. Extraction, reconciliation, and persistence decisions
 
-Issue #37 was separately approved, implemented in PR #38, reviewed by Dharma, and merged. It delivered:
+After #57, #58 requires separate approval for destructive removal, followed by
+#59's ownership reconciliation. Use #60 for future persistence work in the
+repository that owns the website. Closing #20 did not authorize new
+persistence implementation.
 
-- exactly `local` and `gcp` persistence modes;
-- local ADC helper boundary with no credentials in browser JavaScript or the repository;
-- project `kriyastack-dev` and bucket `gs://kriyastack-dev-workouts`;
-- versioned planned/actual `WorkoutRecord` data and provenance;
-- immutable, date-partitioned Parquet snapshots;
-- manifest and generation-checked `manifests/current.json`;
-- JSON backup, preview/validation, explicit duplicate handling, and read-back verification;
-- visible cloud failures, manual retry/re-entry, no silent Local Storage fallback, and no automatic local clearing.
-
-Iceberg, Spark, databases, deployed browser authentication, multi-user support, offline sync, production recovery, and Wikidiary remain deferred.
-
-### 4. Security review — #17 — next
-
-The frontend, GCP, navigation-control, Wiki, and workflow-skill increments are now complete. Invoke the dedicated security-review agent next. Review repository-controlled application code, CSV import, browser persistence, ADC/helper boundaries, agent definitions, GitHub workflows, Wiki handling, attribution guidance, and permission boundaries. The review must not modify code or configuration. Remediation requires separate approval and bounded work.
-
-### 5. Workflow retrospective — #18
-
-After implementation and the security review, conduct the evidence-based retrospective required by #18. Assess role boundaries, approval gates, handoffs, documentation freshness, and process friction. Recommendations remain advisory until Ron approves separate changes.
-
-### 6. Import diagnosis — #40
+### 5. Independent tracks
 
 Capture the exact error, browser and console context, CSV header and encoding,
-and a minimal reproducer. Classify the failure as file reading, CSV parsing,
-browser behavior, or persistence before defining an implementation scope. Keep
-it separate from the security review and navigation-control fix.
-
-### 7. QA gap — #5
-
-Keep #5 open as a visible future decision. Do not design or create an independent QA agent unless Ron later approves a separate scope based on demonstrated need.
+and a minimal reproducer for #40 before defining a fix. Keep #40 separate from
+security review and repository extraction. Keep #5 open as a visible future
+decision; it does not authorize an independent QA role.
 
 ## Approval gates and scope controls
 
 - Research and recommendations are not execution authorization.
-- Before code changes, Wiki publication, PR updates, or other consequential writes, verify an explicit approval comment by Ron (`@breierron`) on the same relevant Issue.
-- Approval must identify the scope and acceptance criteria being approved; assignment, labels, silence, or approval elsewhere do not substitute.
-- If scope, constraints, or acceptance criteria materially change, stop and obtain renewed approval on that Issue.
-- The #20 approval authorizes this roadmap Wiki publication and the architecture direction; it does not authorize application implementation, credentials, deployment, bucket mutation, or local-data deletion.
-- Ron retains product, architecture, approval, and merge authority.
-- Wiki updates must remain separate from application code and Issue edits unless explicitly scoped and approved.
+- Before code changes, Wiki publication, PR updates, or other consequential
+  writes, verify an explicit approval comment by Ron (`@breierron`) on the same
+  relevant Issue.
+- Approval must identify the approved scope and acceptance criteria; assignment,
+  labels, silence, or approval elsewhere do not substitute.
+- If scope, constraints, or acceptance criteria materially change, stop and
+  obtain renewed approval on that Issue.
+- Approval of #48 authorizes this documentation reconciliation only. It does
+  not authorize #49, #50, #51, #52, application implementation, agent or
+  workflow changes, credentials, deployment, security remediation,
+  repository extraction, or destructive deletion.
+- Ron retains product, architecture, publication, approval, and merge
+  authority. Agents do not merge pull requests.
+- Issues are closed only after acceptance criteria and merged or published
+  evidence are verified; a suggestion of completion is not sufficient.
 
-## Risks and controls
+## Security awareness status for this documentation change
 
-- **ADC exposure:** keep credentials in a local helper; never deliver them to browser JavaScript, page source, Local Storage, or Git.
-- **Data loss during migration:** require downloadable JSON backup, validation, explicit duplicate handling, read-back verification, and no automatic local clearing.
-- **Cloud inconsistency:** publish immutable snapshots and update the current pointer with generation checking; make conflicts visible.
-- **Model drift:** preserve planned/completed separation, optional date semantics, stable IDs, imported metrics, provenance, and Strava deduplication.
-- **Scope expansion:** do not add frameworks, databases, offline queues, production recovery, Iceberg, Spark, or multi-user requirements without new approval.
-- **Documentation drift:** verify merged PRs, Wiki pages, and current repository state before closing or revising roadmap items.
-- **Overloaded increments:** keep frontend and GCP implementation Issues separate unless Ron explicitly chooses a combined scope.
+The Initial Security Review findings are **deferred** and unaffected by this
+documentation-only reconciliation:
 
-## Completion and closure criteria
+1. browser `localStorage` contains unencrypted personal and Strava-derived
+   data;
+2. GCP snapshot integrity metadata is not independently authenticated; and
+3. ADC permissions depend on the runtime environment.
 
-- **#35:** acceptance tests passed, direct-open behavior and stored data remained compatible, Dharma approved PR #36, and PR #36 merged.
-- **#37:** GCP adapter, local ADC boundary, snapshot/manifest protocol, migration safeguards, failure behavior, and focused tests were implemented in PR #38; Dharma approved the revised PR and PR #38 merged.
-- **#39:** list and calendar controls are visible and functional only in their intended views; regression tests passed; Dharma reviewed PR #43; and PR #43 merged.
-- **#41:** the approved Engineering Principles parent page and Clean Code and GCP Engineering subpages were published and linked.
-- **#42:** the two shared lifecycle skills, approval-gate guidance, and agent attribution convention were implemented and merged in PR #44.
-- **GCP implementation Issue:** adapter, helper boundary, snapshot/manifest protocol, migration safeguards, failure behavior, and focused tests satisfy the approved criteria; no credentials or unrelated architecture are introduced.
-- **#17:** security report posted with findings, evidence, severity, limitations, and no unapproved remediation.
-- **#18:** retrospective posted with observations separated from optional proposals.
-- **#5:** remains open until Ron approves a separate QA decision, or is explicitly closed as deferred by Ron.
-- Issues are closed only after acceptance criteria and merged-work evidence are verified; comments that merely suggest completion are not sufficient.
+No runtime, IAM, credential, storage, cryptographic, infrastructure, or Wiki
+security-remediation change is authorized by this page.
 
-## Ron's remaining actions
+## Snapshot source and limitations
 
-The completed work is already merged or published. To finish the remaining
-open Issues, follow this sequence:
-
-1. **Run #17 - security review.** Ask Sutra to invoke the dedicated
-   security-review agent. The review should be read-only and cover application
-   data flows, CSV import, browser persistence, ADC and GCP boundaries, agent
-   definitions, GitHub workflows, Wiki handling, attribution guidance, and
-   permission boundaries. Review findings do not authorize remediation.
-2. **Decide on remediation.** For each confirmed security finding, approve a
-   separate, bounded Issue before code or configuration changes are made. If
-   there are no actionable findings, record that conclusion and close #17.
-3. **Complete #40 separately.** Add the exact import error, browser and console
-   context, CSV header and encoding, and a minimal reproducer. After the cause
-   is classified, approve a focused implementation Issue if a fix is needed.
-   Do not combine this work with the security review or persistence design.
-4. **Complete #18 after #17.** Ask Sutra to coordinate an evidence-based
-   workflow retrospective using the completed Issues, PRs, reviews, and
-   security findings. Approve any resulting agent or workflow changes in
-   separate Issues.
-5. **Decide the future of #20.** The architecture is documented, but
-   implementation is not authorized by #20. Either leave it as a design record
-   or create and approve a focused persistence implementation Issue with
-   acceptance criteria for the adapter, migration, backups, tests, and local
-   setup.
-6. **Decide the future of #5.** Keep the QA gap as a tracking item, or create
-   and approve a separate proposal if an independent QA role is now justified.
-   Do not create the role from #5's current scope.
-7. **Close Issues only after evidence.** Close each Issue after its acceptance
-   criteria, review outcome, and merged or published evidence are recorded.
+The snapshot source is the GitHub repository's Issues and pull requests,
+repository `main` state, and the complete current Wiki read on **2026-12-07**.
+GitHub state can change after publication. The repository PR for this
+reconciliation records implementation evidence; the Wiki page is the
+published roadmap source.
 
 For any new implementation or Wiki publication, add an explicit approval
 comment to the same Issue before work begins:
