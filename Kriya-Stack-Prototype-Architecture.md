@@ -21,6 +21,48 @@ The design is intentionally personal-only, GCP-oriented, and non-production.
 It preserves user control and portability while avoiding a service fleet,
 multi-user product, or generalized data platform.
 
+## Current implementation focus
+
+Ron has narrowed the first implementation increment to a useful personal,
+non-production prototype:
+
+- polish the frontend and split functionality into clear pages;
+- provide common navigation shared by all app pages;
+- edit and delete individual workout records;
+- provide a clearly separated **Delete all test data** action for development
+  convenience; and
+- save and load personal app data in `gs://kriyastack-dev-workouts` through the
+  local ADC helper boundary described below.
+
+The internal development Wikidiary is not visible in the application, is not
+part of app navigation, and must not be mixed with workout or other app data.
+It remains internal development material only.
+
+### Initial implementation scope
+
+This documentation records the following bounded acceptance criteria for the
+initial implementation; it does not authorize application-code changes:
+
+1. The app presents clear pages with common navigation and keeps each page's
+   purpose understandable.
+2. A user can edit and delete one workout record, with the result visible after
+   reload in the selected persistence mode.
+3. **Delete all test data** is a distinct, clearly labeled development action;
+   it is not combined with single-record deletion and is not an automatic
+   cleanup path.
+4. Local mode remains available, and GCP mode saves and loads personal data in
+   `gs://kriyastack-dev-workouts` through the local ADC helper; ADC credentials
+   never reach browser JavaScript.
+5. GCP data continues to use the approved versioned `WorkoutRecord`, immutable
+   Parquet snapshots, manifest, and generation-checked current pointer.
+6. Cloud failures remain visible, with manual retry or re-entry and no silent
+   Local Storage fallback or automatic local-data clearing.
+7. The internal development Wikidiary is absent from the app UI, navigation,
+   runtime storage, and workout-data model.
+
+These criteria are intentionally limited to the first implementation step.
+They do not require production deployment or production operations.
+
 ## Current local skateboard and future GCP mode
 
 ### Current skateboard
@@ -162,12 +204,14 @@ Planned and actual activity are related but not conflated. A completed record
 may retain the planned record ID/title link, while an imported activity may
 have no planned counterpart.
 
-### Reflections and wikidiary
+### Reflections and internal development Wikidiary
 
 Historical workout facts remain separate from later reflections. Reflections
 are append-safe related records, suitable for dated observations or curated
-durable knowledge. A future wikidiary is not a second representation of a
-workout and is not included in the initial persistence implementation.
+durable knowledge. The internal development Wikidiary is a separate working
+space: it is not user-facing, not linked from app navigation, not loaded by the
+application, and not stored in the workout/app-data objects or manifests. It is
+not included in the initial persistence implementation.
 
 ## Object layout
 
@@ -313,21 +357,22 @@ the repository, browser storage, page source, or client-side configuration.
 
 ## Explicit non-goals
 
-This prototype does not include:
+The following production or product concerns are deferred, not requirements
+for this initial implementation:
 
-- production availability, SLOs, monitoring, or on-call operations;
-- multiple users, teams, accounts, or cross-account isolation;
-- browser-exposed service credentials;
-- a deployed authenticated web origin;
-- a provider other than GCP Cloud Storage;
-- a database, API service, Apache Iceberg, Spark, or generalized lakehouse;
-- automatic offline queues or background synchronization;
-- automatic conflict merging or silent last-write-wins behavior;
-- automatic local-data deletion;
-- retention locks, required object versioning, or a complex backup service;
-- a full reflections or wikidiary product;
-- speculative activity schemas for every future betterment domain;
-- implementation authorization.
+- multi-user accounts, teams, or cross-account isolation;
+- deployed browser authentication or browser-exposed service credentials;
+- offline queues, background synchronization, or automatic conflict merging;
+- automatic recovery, rollback, or indefinite retry;
+- complex retention, backup, recovery, or monitoring/SLO services;
+- Apache Iceberg, Spark, a database, API service, or generalized lakehouse;
+- a user-facing reflections or Wikidiary product;
+- production availability, on-call operations, or a generalized multi-domain
+  activity model.
+
+The prototype still does not authorize credentials creation, deployment,
+bucket mutation, or any application-code change merely by documenting this
+architecture.
 
 ## Open future work
 
@@ -349,3 +394,5 @@ prototype:
 
 The skateboard remains the source of learning. Future architecture should be
 expanded incrementally: skateboard -> scooter -> bicycle -> car.
+
+
