@@ -7,7 +7,7 @@
 > implementation. It was reconciled against the GitHub Issues, pull requests,
 > repository state, and current Wiki at the exact snapshot timestamp above.
 
-See the approved [Agentic Engineering Stack Transition Roadmap](Agentic-Engineering-Stack-Transition-Roadmap) for the path to separating the website repository from the reusable engineering-stack/plugin host.
+See the proposed [Kriya Stack Agentic Engineering Stack — Target Architecture](Kriya-Stack-Agentic-Engineering-Stack-Target-Architecture) for the Issue #53 boundary between the reusable engineering stack/plugin host and the future website repository. It is proposal-only and does not authorize extraction or implementation.
 
 ## Current GitHub inventory
 
@@ -154,3 +154,4 @@ For any new implementation or Wiki publication, add an explicit approval
 comment to the same Issue before work begins:
 
 > Approved: proceed with the scope and acceptance criteria in this Issue.
+
