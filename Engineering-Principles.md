@@ -15,6 +15,11 @@ and merge authority.
   - [Clean Code](Engineering-Principles-Clean-Code)
   - [Best Practices in GCP Engineering](Engineering-Principles-GCP-Engineering)
   - [Agentic Engineering Stacks](Engineering-Principles-Agentic-Engineering-Stacks)
+  - [GitHub and Copilot as the Software-Creation Platform](Engineering-Principles-GitHub-Copilot-Platform)
+  - [Agent Knowledge Architecture](Engineering-Principles-Agent-Knowledge-Architecture)
+  - [Evaluating Agent and Workflow Quality](Engineering-Principles-Agent-Workflow-Quality)
+  - [Cost-Aware Agentic Workflows](Engineering-Principles-Cost-Aware-Agentic-Workflows)
+  - [Architecture Documents to Issues and Pull Requests](Engineering-Principles-Architecture-to-Issues-PRs)
 - [Durable principles and local conventions](#durable-principles-and-local-conventions)
 - [Decision and exception record](#decision-and-exception-record)
 
@@ -49,6 +54,28 @@ JavaScript and Node code.
 
 Guidance for authentication, IAM, Cloud Storage, reliability, observability,
 cost, and operational decisions when Kriya Stack uses Google Cloud.
+
+### [GitHub and Copilot as the Software-Creation Platform](Engineering-Principles-GitHub-Copilot-Platform)
+
+The platform and authority model for using GitHub and Copilot to create
+software.
+
+### [Agent Knowledge Architecture](Engineering-Principles-Agent-Knowledge-Architecture)
+
+How agents use, distinguish, maintain, and cite project knowledge.
+
+### [Evaluating Agent and Workflow Quality](Engineering-Principles-Agent-Workflow-Quality)
+
+How to evaluate complete agent-assisted workflows instead of judging plausible
+output alone.
+
+### [Cost-Aware Agentic Workflows](Engineering-Principles-Cost-Aware-Agentic-Workflows)
+
+How to control computational, financial, latency, and human-review costs.
+
+### [Architecture Documents to Issues and Pull Requests](Engineering-Principles-Architecture-to-Issues-PRs)
+
+How architectural reasoning becomes bounded, approved, traceable delivery.
 
 ## Durable principles and local conventions
 

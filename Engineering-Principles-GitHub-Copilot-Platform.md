@@ -1,0 +1,66 @@
+<img src="https://raw.githubusercontent.com/breierron/kriyastack/main/assets/avatars/vidya.png" width="48" alt="Vidya: a teal magnifying glass and evidence diamonds above an open book."> **Vidya**
+
+# GitHub and Copilot as the Software-Creation Platform
+
+**Status:** Advisory internal engineering guidance
+
+Kriya Stack uses GitHub and Copilot as the primary platform for creating
+software. GitHub is the system of record for consequential work. Copilot and
+its agents are bounded collaborators that help people inspect context, refine
+work, research, implement approved changes, and prepare reviews.
+
+## Traceable work
+
+A consequential change should be understandable from its GitHub record:
+
+1. **Issue:** captures the problem, intended outcome, acceptance criteria,
+   constraints, and unresolved questions.
+2. **Repository guidance:** records durable conventions, boundaries, agent
+   responsibilities, and testing instructions.
+3. **Pull request:** contains the proposed implementation, linked Issue,
+   validation evidence, review discussion, and remaining risks.
+4. **Merge:** occurs only after human review and the final human merge
+   decision.
+
+Local tools perform edits and tests, but local conversations and files are not
+the system of record for consequential decisions.
+
+## Roles and authority
+
+Agents may research, refine, implement approved work, review, and prepare
+documentation within a bounded role. Agent comments and avatars identify
+project-role content; they do not create separate GitHub identities or formal
+human approvals.
+
+Copilot-generated code and reviews remain subject to normal validation.
+Automated or agent review is an additional perspective, not a substitute for
+human review or merge authority.
+
+Internal development guidance—`.github/agents`, `.github/skills`, repository
+instructions, Issues, pull requests, and Wiki pages—is not application runtime
+behavior and must remain separate from the product being developed.
+
+## Durable principles
+
+- Keep consequential decisions and implementation history in GitHub.
+- Use small, reviewable changes linked to bounded work.
+- Preserve human approval and merge authority.
+- Treat agents as advisory collaborators with explicit scopes.
+- Separate development tooling from application runtime behavior.
+
+## Context-dependent practices
+
+Sutra, Dharma, Karma, and Vidya have current project roles; their names and
+exact responsibilities may evolve. A trivial change may not need an Issue, and
+automatic Copilot review may be useful without being required.
+
+## Sources
+
+- [Tracking your work with issues](https://docs.github.com/en/issues/tracking-your-work)
+- [About pull requests](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/about-pull-requests)
+- [Custom instructions for GitHub Copilot](https://docs.github.com/en/copilot/concepts/prompting-and-context/custom-instructions)
+- [Using GitHub Copilot code review](https://docs.github.com/en/copilot/how-tos/use-copilot-agents/use-code-review)
+
+These sources support the broad principles. Current product behavior and
+availability remain subject to GitHub plan and release changes.
+

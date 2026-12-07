@@ -1,0 +1,54 @@
+<img src="https://raw.githubusercontent.com/breierron/kriyastack/main/assets/avatars/vidya.png" width="48" alt="Vidya: a teal magnifying glass and evidence diamonds above an open book."> **Vidya**
+
+# Cost-Aware Agentic Workflows
+
+**Status:** Advisory internal engineering guidance
+
+Cost awareness is part of workflow design, not an after-the-fact billing
+exercise. Before invoking an agent, define the smallest useful question or
+change, expected evidence, and stopping condition.
+
+## Practical guidance
+
+- Keep Issues and context focused.
+- Search the repository before broad external research.
+- Use small, composable tasks.
+- Prefer deterministic tools and tests where they are sufficient.
+- Use lower-cost capability for routine work when quality is adequate.
+- Escalate to stronger models or deeper workflows only when difficulty or risk
+  warrants it.
+- Set explicit iteration, time, and tool-call limits.
+- Require human checkpoints before consequential actions.
+
+Measure more than monetary cost: latency, premium requests, tool usage,
+retries, review effort, and rework. A cheaper workflow that creates unsafe or
+low-quality output is not cost-effective.
+
+Budgets and limits should fail safely by stopping or requesting human
+direction, never by silently broadening scope. Cost controls must not bypass
+approval, security review, validation, or merge authority.
+
+## Durable principles
+
+- Optimize total value, not model price alone.
+- Bound work before execution.
+- Escalate capability only when justified.
+- Measure retries, rework, latency, and human effort.
+- Set stopping conditions and safe failure behavior.
+- Never trade required approval or validation for lower cost.
+
+## Context-dependent practices
+
+Copilot allowances, model multipliers, budgets, quotas, and billing categories
+vary by plan and date. Exact model-routing policies and budgets should remain
+configuration choices rather than durable architecture principles.
+
+## Sources
+
+- [GitHub Copilot premium requests](https://docs.github.com/en/copilot/reference/copilot-billing/request-based-billing-legacy/github-copilot-premium-requests)
+- [GitHub billing and usage](https://docs.github.com/actions/concepts/billing-and-usage)
+- [Building effective agents](https://www.anthropic.com/research/building-effective-agents)
+
+Pricing, quotas, multipliers, and included usage must be rechecked before
+operational decisions.
+
