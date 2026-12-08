@@ -33,7 +33,19 @@ sandbox to consume Kriya Stack or beginning application implementation.
 
 ## Rollout sequence
 
-### Stage 1 - Kriya Stack consumer readiness
+The GitHub milestone numbers are not the rollout order. GitHub currently
+records the milestones as:
+
+- **Sandbox Plugin POC** - milestone 1
+- **Workout Application Adoption** - milestone 2
+- **Kriya Stack 1.0 - Consumer Readiness** - milestone 3
+
+The dependency order is:
+
+**Kriya Stack 1.0 - Consumer Readiness -> Sandbox Plugin POC -> separate
+Workout Application Adoption decision**
+
+### Kriya Stack 1.0 - Consumer Readiness
 
 Prepare the smallest reliable foundation that the sandbox can consume:
 
@@ -49,9 +61,9 @@ Workflow improvements such as documentation-drift reporting, review
 ceremonies, PR-quality automation, Projects/views, templates, Actions,
 CODEOWNERS, and rulesets can be added later when their value is demonstrated.
 
-### Stage 2 - Sandbox plugin proof of concept
+### Sandbox Plugin POC
 
-After the Stage 1 readiness work and a separate approval to consume Kriya
+After Kriya Stack 1.0 readiness work and a separate approval to consume Kriya
 Stack:
 
 - Confirm the sandbox architecture and browser-app scope.
@@ -64,16 +76,16 @@ Stack:
 The sandbox POC must not silently expand into workout-app extraction,
 production deployment, credential work, or runtime redesign.
 
-### Stage 3 - Separate workout-application decision
+### Workout Application Adoption
 
-Only after the sandbox POC is evaluated may Ron decide whether to consider the
-workout application as another consumer. That decision requires its own
+Only after the Sandbox Plugin POC is evaluated may Ron decide whether to
+consider the workout application as another consumer. That decision requires its own
 architecture, ownership, extraction, validation, and implementation approvals.
 
 ## Approval gates
 
 1. **Repository creation:** complete. The empty private sandbox exists.
-2. **Stage 1 readiness:** define and validate the guidance contract, fixture,
+2. **Kriya Stack 1.0 readiness:** define and validate the guidance contract, fixture,
    minimum planning records, and immutable source release.
 3. **Sandbox consumption:** Ron approves the architecture and the specific
    integration scope on its own Issue.
