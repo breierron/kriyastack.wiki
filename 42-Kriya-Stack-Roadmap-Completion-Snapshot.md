@@ -11,6 +11,50 @@
 > **Boundary:** This Wiki reorganization does not change runtime/application code, remediate security findings, or alter agent/workflow behavior.
 <img src="https://raw.githubusercontent.com/breierron/kriyastack/main/assets/avatars/karma.png" width="96" alt="Karma: four ascending colored steps linked by a rising teal path."> **Karma**
 
+<img src="https://raw.githubusercontent.com/breierron/kriyastack/main/assets/avatars/sutra.png" width="96" alt="Sutra: a continuous teal thread weaving through four colored nodes."> **Sutra**
+
+## Current working-plan reconciliation
+
+> **Snapshot:** 2026-12-08T11:39:47Z
+> **Source:** GitHub Issues and comments, merged PRs, repository `main`, and this Wiki page.
+> **Authority:** Dated coordination record; not live monitoring, implementation authorization, or merge approval.
+
+Ron approved publication of this reconciliation on Issue [#101](https://github.com/breierron/kriyastack/issues/101) at 2026-12-08T11:38:58Z. The current GitHub inventory contains these open Issues:
+
+- **#73** — Sandbox plugin validation app; architecture proposal approved, but repository creation and implementation remain unapproved.
+- **#81** — Plugin fixture and authority-boundary validation; no same-Issue Ron approval recorded.
+- **#82** — Consumer onboarding and architecture-to-Issue path; no same-Issue Ron approval recorded.
+- **#83** — Immutable Kriya Stack 1.0 baseline; no same-Issue Ron approval recorded.
+- **#84–#90** — Engineering-principle, Wiki, GitHub workflow, role-coverage, deferral, and Project-pattern research/planning Issues.
+- **#91–#93** — Darpan, Niti, and Manan candidate-agent evaluations; proposal-only.
+- **#100** — Adoption of agent headers in future comments and documents; no same-Issue Ron approval recorded.
+- **#101** — This working-plan reconciliation; publication approved, with implementation and merge authority unchanged.
+
+### Recommended completion sequence
+
+1. **Consumer readiness:** #83 → #81 → #82 → #73. Resolve the baseline policy first, validate the fixture and authority boundaries, document the consumer path, then resolve the remaining sandbox decisions. Any repository creation or implementation needs a separate approved scope.
+2. **Engineering-principle and workflow evidence:** #84 → #85–#90. Keep research, recommendations, planning, publication, Project configuration, and technology selection as separate approved scopes.
+3. **Candidate-agent evaluations:** #91–#93. Keep Darpan, Niti, and Manan proposal-only until their boundaries and evidence are evaluated.
+4. **Presentation adoption:** #100. Use dark headers in future GitHub comments and light headers in repository/Wiki documents, with one example and one validation fixture; do not migrate historical content.
+
+Completed evidence informing this plan includes Issues **#94, #96, and #98** and merged PRs **#95, #97, and #99**. Those results are completed evidence, not reopened work.
+
+### Boundaries and limitations
+
+- No Issue, label, assignment, dependency, approval, PR, or merge state was changed by this publication.
+- Silence, an open Issue, an assignment, or a request for handoff does not establish approval or active work.
+- GitHub does not provide automatic comment monitoring or multi-agent coordination for this record.
+- Any discrepancy between this snapshot and later GitHub state should be handled by a dated reconciliation, not silent rewriting.
+- The three Initial Security Review findings remain unaffected by this documentation publication: browser `localStorage` data, GCP snapshot integrity metadata, and ADC/runtime permission boundaries.
+
+### Sources
+
+- [Issue #101 — Reconcile and publish the working plan](https://github.com/breierron/kriyastack/issues/101)
+- [Issue #73](https://github.com/breierron/kriyastack/issues/73), [#81](https://github.com/breierron/kriyastack/issues/81), [#82](https://github.com/breierron/kriyastack/issues/82), [#83](https://github.com/breierron/kriyastack/issues/83)
+- [Issues #84–#93](https://github.com/breierron/kriyastack/issues?q=is%3Aissue+is%3Aopen)
+- [Issue #100 — Adopt agent headers](https://github.com/breierron/kriyastack/issues/100)
+- [Merged PR #95](https://github.com/breierron/kriyastack/pull/95), [#97](https://github.com/breierron/kriyastack/pull/97), and [#99](https://github.com/breierron/kriyastack/pull/99)
+
 > **Roadmap snapshot: 2026-12-07T21:22:00Z.** This page records sequencing and
 > coordination guidance; it does not authorize application-code
 > implementation. It was reconciled against the GitHub Issues, pull requests,
