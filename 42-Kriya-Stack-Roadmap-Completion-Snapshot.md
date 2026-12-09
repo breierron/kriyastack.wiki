@@ -26,7 +26,7 @@ Ron approved publication of this reconciliation on Issue [#101](https://github.c
 - **#82** — Consumer onboarding and architecture-to-Issue path; no same-Issue Ron approval recorded.
 - **#83** — Immutable Kriya Stack 1.0 baseline; no same-Issue Ron approval recorded.
 - **#84–#90** — Engineering-principle, Wiki, GitHub workflow, role-coverage, deferral, and Project-pattern research/planning Issues.
-- **#91–#93** — Darpan, Niti, and Manan candidate-agent evaluations; proposal-only.
+- **#91–#93** — candidate-agent evaluations; proposal-only.
 - **#100** — Adoption of agent headers in future comments and documents; no same-Issue Ron approval recorded.
 - **#101** — This working-plan reconciliation; publication approved, with implementation and merge authority unchanged.
 
@@ -34,7 +34,7 @@ Ron approved publication of this reconciliation on Issue [#101](https://github.c
 
 1. **Consumer readiness:** #83 → #81 → #82 → #73. Resolve the baseline policy first, validate the fixture and authority boundaries, document the consumer path, then resolve the remaining sandbox decisions. Any repository creation or implementation needs a separate approved scope.
 2. **Engineering-principle and workflow evidence:** #84 → #85–#90. Keep research, recommendations, planning, publication, Project configuration, and technology selection as separate approved scopes.
-3. **Candidate-agent evaluations:** #91–#93. Keep Darpan, Niti, and Manan proposal-only until their boundaries and evidence are evaluated.
+3. **Candidate-agent evaluations:** #91–#93. Keep these proposal-only until their boundaries and evidence are evaluated.
 4. **Presentation adoption:** #100. Use dark headers in future GitHub comments and light headers in repository/Wiki documents, with one example and one validation fixture; do not migrate historical content.
 
 Completed evidence informing this plan includes Issues **#94, #96, and #98** and merged PRs **#95, #97, and #99**. Those results are completed evidence, not reopened work.
