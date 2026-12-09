@@ -9,6 +9,16 @@
 > **Published facts:** The original page content and cited links are preserved below with navigation terminology updated.
 > **Remaining uncertainty:** Current status, external link behavior, and proposal acceptance remain subject to the source records and later approved work.
 > **Boundary:** This Wiki reorganization does not change runtime/application code, remediate security findings, or alter agent/workflow behavior.
+
+![KARMA कर्म — Karma, lemma karman. Dictionary gloss: action, work, deed, function, duty, practice. A light Wiki and document header using the Karma role icon; project metaphor: ascending steps for approved implementation.](https://raw.githubusercontent.com/breierron/kriyastack/main/assets/headers/karma-wiki-light.svg)
+**Karma** — implementation update.
+
+> **Repository authority:** The current agent-facing cost principles are canonical in the repository’s [Cost-Aware Workflows](https://github.com/breierron/kriyastack/blob/main/docs/process/cost-aware-workflows.md) document on `main`. This Wiki page remains the human-facing explanation and preserves time-sensitive pricing uncertainty and non-authorization boundaries.
+>
+> **Ownership:** Owner: Vidya. Reviewers: Sutra / Dharma / Ron. Review when related guidance changes. Added by Karma under [Issue #111](https://github.com/breierron/kriyastack/issues/111); it does not select models, authorize spending, or bypass approval.
+>
+> **Revision record (2026-12-09):** Authored by authenticated account `@breierron` in the Karma role. Editorial/advisory revision adds the repository authority link and ownership context while retaining the prior guidance, status, provenance, uncertainty, and non-authorization boundary. Pricing and quota details remain time-sensitive and operational choices remain out of scope.
+
 <img src="https://raw.githubusercontent.com/breierron/kriyastack/main/assets/avatars/vidya.png" width="48" alt="Vidya: a teal magnifying glass and evidence diamonds above an open book."> **Vidya**
 
 # Cost-Aware Agentic Workflows

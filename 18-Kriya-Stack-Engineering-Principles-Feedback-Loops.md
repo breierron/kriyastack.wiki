@@ -9,6 +9,16 @@
 > **Published facts:** The original page content and cited links are preserved below with navigation terminology updated.
 > **Remaining uncertainty:** Current status, external link behavior, and proposal acceptance remain subject to the source records and later approved work.
 > **Boundary:** This Wiki reorganization does not change runtime/application code, remediate security findings, or alter agent/workflow behavior.
+
+![KARMA कर्म — Karma, lemma karman. Dictionary gloss: action, work, deed, function, duty, practice. A light Wiki and document header using the Karma role icon; project metaphor: ascending steps for approved implementation.](https://raw.githubusercontent.com/breierron/kriyastack/main/assets/headers/karma-wiki-light.svg)
+**Karma** — implementation update.
+
+> **Repository authority:** The current agent-facing feedback-loop guidance is canonical in the repository’s [Feedback Loops](https://github.com/breierron/kriyastack/blob/main/docs/process/feedback-loops.md) document on `main`. This Wiki page remains the human-facing explanation and preserves its provenance, deferred automation, and non-authorization boundaries.
+>
+> **Ownership:** Owner: Sutra. Reviewers: Dharma / Vidya / Ron. Review when related guidance changes. Added by Karma under [Issue #111](https://github.com/breierron/kriyastack/issues/111); it is not a live status signal or formal review.
+>
+> **Revision record (2026-12-09):** Authored by authenticated account `@breierron` in the Karma role. Editorial/advisory revision adds the repository authority link and ownership context while retaining the prior guidance, status, provenance, uncertainty, deferred automation, and non-authorization boundary. This page remains explanatory rather than a live status signal.
+
 This advisory describes a lightweight feedback-loop flow for agent-assisted
 work. GitHub Issues and pull requests are the canonical records: they carry
 the request, decisions, artifacts, responses, and provenance. A Project may

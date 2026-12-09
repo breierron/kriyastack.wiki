@@ -10,6 +10,15 @@
 > **Remaining uncertainty:** Wiki redirect behavior and dated snapshot freshness must be verified rather than assumed.
 > **Boundary:** Navigation does not establish architecture, authorize implementation, remediate findings, or alter agent/workflow behavior.
 
+![KARMA कर्म — Karma, lemma karman. Dictionary gloss: action, work, deed, function, duty, practice. A light Wiki and document header using the Karma role icon; project metaphor: ascending steps for approved implementation.](https://raw.githubusercontent.com/breierron/kriyastack/main/assets/headers/karma-wiki-light.svg)
+**Karma** — implementation update.
+
+> **Repository authority:** The repository on `main` is canonical for current agent-facing guidance. Start with the [repository README](https://github.com/breierron/kriyastack/blob/main/README.md), [repository guidance](https://github.com/breierron/kriyastack/tree/main/docs), [agent profiles](https://github.com/breierron/kriyastack/tree/main/.github/agents), and [workflow skills](https://github.com/breierron/kriyastack/tree/main/.github/skills). This Wiki remains the human-facing explanation, navigation, provenance, and historical record; it does not become a second source of truth or authorize work.
+>
+> **Ownership:** Owner: Sutra. Reviewers: Dharma / Vidya / Ron. Review when related guidance or navigation changes. This addition was prepared by Karma under [Issue #111](https://github.com/breierron/kriyastack/issues/111); Ron retains publication, approval, and merge authority.
+>
+> **Revision record (2026-12-09):** Authored by authenticated account `@breierron` in the Karma role. Editorial/advisory revision adds repository authority links and ownership context while retaining the prior navigation, status, provenance, uncertainty, and non-authorization boundary. Remaining uncertainty is Wiki-link freshness and redirect behavior; this revision does not authorize implementation or change agent/workflow behavior.
+
 ## Canonical navigation
 
 - [Engineering Principles](10-Kriya-Stack-Engineering-Principles)

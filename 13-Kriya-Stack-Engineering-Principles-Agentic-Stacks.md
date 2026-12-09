@@ -9,6 +9,16 @@
 > **Published facts:** The original page content and cited links are preserved below with navigation terminology updated.
 > **Remaining uncertainty:** Current status, external link behavior, and proposal acceptance remain subject to the source records and later approved work.
 > **Boundary:** This Wiki reorganization does not change runtime/application code, remediate security findings, or alter agent/workflow behavior.
+
+![KARMA कर्म — Karma, lemma karman. Dictionary gloss: action, work, deed, function, duty, practice. A light Wiki and document header using the Karma role icon; project metaphor: ascending steps for approved implementation.](https://raw.githubusercontent.com/breierron/kriyastack/main/assets/headers/karma-wiki-light.svg)
+**Karma** — implementation update.
+
+> **Repository authority:** The current agent-facing principles are canonical in the repository’s [Agentic Workflow Boundaries](https://github.com/breierron/kriyastack/blob/main/docs/architecture/agentic-workflow-boundaries.md) on `main`. This Wiki page remains the human-facing explanation and preserves historical provenance, uncertainty, and non-authorization boundaries.
+>
+> **Ownership:** Owner: Vidya. Reviewers: Dharma / Ron. Review when related guidance changes. Added by Karma under [Issue #111](https://github.com/breierron/kriyastack/issues/111); this link does not create agents, automation, or approval.
+>
+> **Revision record (2026-12-09):** Authored by authenticated account `@breierron` in the Karma role. Editorial/advisory revision adds the repository authority link and ownership context while retaining the prior guidance, status, provenance, uncertainty, and non-authorization boundary. The repository document is the current agent-facing source; this Wiki page remains explanatory.
+
 <img src="https://raw.githubusercontent.com/breierron/kriyastack/main/assets/avatars/vidya.png" width="48" alt="Vidya: a teal magnifying glass and evidence diamonds above an open book."> **Vidya**
 
 # Agentic Engineering Stacks

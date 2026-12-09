@@ -9,6 +9,18 @@
 > **Published facts:** The original page content and cited links are preserved below with navigation terminology updated.
 > **Remaining uncertainty:** Current status, external link behavior, and proposal acceptance remain subject to the source records and later approved work.
 > **Boundary:** This Wiki reorganization does not change runtime/application code, remediate security findings, or alter agent/workflow behavior.
+
+![KARMA कर्म — Karma, lemma karman. Dictionary gloss: action, work, deed, function, duty, practice. A light Wiki and document header using the Karma role icon; project metaphor: ascending steps for approved implementation.](https://raw.githubusercontent.com/breierron/kriyastack/main/assets/headers/karma-wiki-light.svg)
+**Karma** — implementation update.
+
+> **Repository authority:** The repository on `main` is canonical for current agent-facing guidance. The durable principles represented here are maintained in the [repository README](https://github.com/breierron/kriyastack/blob/main/README.md), [knowledge model](https://github.com/breierron/kriyastack/blob/main/docs/architecture/knowledge-model.md), [agentic workflow boundaries](https://github.com/breierron/kriyastack/blob/main/docs/architecture/agentic-workflow-boundaries.md), [GitHub and Copilot guidance](https://github.com/breierron/kriyastack/blob/main/docs/process/github-copilot.md), [cost-aware workflows](https://github.com/breierron/kriyastack/blob/main/docs/process/cost-aware-workflows.md), [architecture-to-Issues workflow](https://github.com/breierron/kriyastack/blob/main/docs/process/architecture-to-issues.md), [feedback loops](https://github.com/breierron/kriyastack/blob/main/docs/process/feedback-loops.md), and [role-attribution guidance](https://github.com/breierron/kriyastack/blob/main/docs/role-attribution.md). This Wiki remains the human-facing explanation and provenance record.
+>
+> **Ownership:** Owner: Sutra. Reviewers: Dharma / Vidya / Ron. Review when related guidance changes. This addition was prepared by Karma under [Issue #111](https://github.com/breierron/kriyastack/issues/111); it does not authorize implementation, publication, approval, or merge.
+>
+> **Revision record (2026-12-09):** Authored by authenticated account `@breierron` in the Karma role. Editorial/advisory revision adds repository authority links and ownership context while retaining the prior principles, status, provenance, uncertainty, and non-authorization boundary. Remaining uncertainty is source freshness and proposal acceptance; this revision does not authorize implementation or change agent/workflow behavior.
+
+> **Issue #111 publication record:** Source Issue [#111](https://github.com/breierron/kriyastack/issues/111). Exact pages changed: `00-Kriya-Stack-Home`, `10-Kriya-Stack-Engineering-Principles`, `11-Kriya-Stack-Engineering-Principles-Agent-Knowledge`, `13-Kriya-Stack-Engineering-Principles-Agentic-Stacks`, `14-Kriya-Stack-Engineering-Principles-GitHub-Copilot`, `16-Kriya-Stack-Engineering-Principles-Cost-Aware-Workflows`, `17-Kriya-Stack-Engineering-Principles-Architecture-to-Issues-PRs`, and `18-Kriya-Stack-Engineering-Principles-Feedback-Loops`. Publication date: 2026-12-09. The content commit and final publication-record commit are reported in the implementation handoff.
+
 Engineering Principles describe how Kriya Stack makes technical tradeoffs while
 remaining understandable, useful, secure, and proportionate to its current
 needs.
