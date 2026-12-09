@@ -110,7 +110,7 @@ Approval of one gate does not approve the next gate. GitHub labels, assignments,
 - Agents propose, research, implement approved work, review, and report evidence; they do not self-approve or merge.
 - The initial plugin is repository-discovered guidance and skills, not a package runtime or cloud service.
 - No workout application extraction, runtime redesign, credentials, deployment, or security remediation is authorized by this rollout map.
-- The three findings in the [Initial Security Review](https://github.com/breierron/kriyastack/wiki/Initial-Securtity-Review) are unaffected/deferred by this planning correction; no browser storage, GCP snapshot integrity, or ADC/runtime permission changes were made.
+- The three findings in the [Initial Security Review](https://github.com/breierron/kriyastack/wiki/51-Kriya-Stack-Security-Review-Initial-2026-12-07) are unaffected/deferred by this planning correction; no browser storage, GCP snapshot integrity, or ADC/runtime permission changes were made.
 
 ## GitHub record
 

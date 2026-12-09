@@ -39,4 +39,4 @@ Sutra coordinates work, Vidya researches, Dharma reviews, Karma implements, and 
 
 ## Compatibility and provenance
 
-Pre-#77 page names remain as compatibility stubs where pages were reorganized. The stubs point to canonical records; GitHub redirect behavior is not assumed. Historical, application-specific, proposal, roadmap, and security evidence remains available and is labeled rather than deleted.
+Selected pre-#77 compatibility stubs were retired under Issue #112 after references were reconciled. Canonical records remain available; GitHub redirect behavior is not assumed. Historical, application-specific, proposal, roadmap, and security evidence remains available and is labeled rather than deleted.
