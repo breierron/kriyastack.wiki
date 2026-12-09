@@ -9,6 +9,12 @@
 > **Published facts:** The original page content and cited links are preserved below with navigation terminology updated.
 > **Remaining uncertainty:** Current status, external link behavior, and proposal acceptance remain subject to the source records and later approved work.
 > **Boundary:** This Wiki reorganization does not change runtime/application code, remediate security findings, or alter agent/workflow behavior.
+
+> **Current records:** The accepted current boundary is in the
+> [repository architecture document](https://github.com/breierron/kriyastack/blob/main/docs/architecture/current-stack-and-sandbox-boundary.md).
+> The fresh sandbox roadmap is tracked in
+> [Issue #116](https://github.com/breierron/kriyastack/issues/116); this dated
+> snapshot is not the current roadmap.
 <img src="https://raw.githubusercontent.com/breierron/kriyastack/main/assets/avatars/karma.png" width="96" alt="Karma: four ascending colored steps linked by a rising teal path."> **Karma**
 
 <img src="https://raw.githubusercontent.com/breierron/kriyastack/main/assets/avatars/sutra.png" width="96" alt="Sutra: a continuous teal thread weaving through four colored nodes."> **Sutra**
@@ -60,11 +66,15 @@ Completed evidence informing this plan includes Issues **#94, #96, and #98** and
 > implementation. It was reconciled against the GitHub Issues, pull requests,
 > repository state, and current Wiki at the exact snapshot timestamp above.
 
-See the proposed [Kriya Stack Agentic Engineering Stack — Target Architecture](31-Kriya-Stack-Architecture-Target-Stack-Boundary) for the Issue #53 boundary between the reusable engineering stack/plugin host and the future website repository. It is proposal-only and does not authorize extraction or implementation.
+The current Kriya Stack and sandbox boundary is recorded in the
+[repository architecture document](https://github.com/breierron/kriyastack/blob/main/docs/architecture/current-stack-and-sandbox-boundary.md).
+The historical [Target Stack Boundary](31-Kriya-Stack-Architecture-Target-Stack-Boundary)
+proposal preserves the earlier Issue #53 boundary discussion and does not
+authorize extraction or implementation.
 
-## Current GitHub inventory
+## GitHub inventory at snapshot time
 
-### Open Issues
+### Open Issues at snapshot time
 
 - **#40** — Diagnose the import failure; evidence is still required.
 - **#48** — Refresh this Completion Roadmap; this reconciliation.

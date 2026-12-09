@@ -1,17 +1,22 @@
 # Kriya Stack — Roadmap — Transition Snapshot
 
-> **Status:** Dated snapshot
+> **Status:** Historical snapshot
 > **Scope:** Historical transition planning
-> **Authority:** Dated planning snapshot; Issue inventory is not a current backlog.
+> **Authority:** Historical planning snapshot; Issue inventory is not a current backlog or roadmap.
 > **Recorded:** 2026-12-07
 > **Provenance:** Original Wiki page Agentic-Engineering-Stack-Transition-Roadmap.md migrated under approved Issue #77 using Vidya’s complete proposal.
 > **Related Issues:** Issue #77; see preserved Issue references below.
 > **Published facts:** The original page content and cited links are preserved below with navigation terminology updated.
 > **Remaining uncertainty:** Current status, external link behavior, and proposal acceptance remain subject to the source records and later approved work.
 > **Boundary:** This Wiki reorganization does not change runtime/application code, remediate security findings, or alter agent/workflow behavior.
+
+> **Current records:** The accepted current boundary is in the
+> [repository architecture document](https://github.com/breierron/kriyastack/blob/main/docs/architecture/current-stack-and-sandbox-boundary.md).
+> The fresh sandbox roadmap is tracked in
+> [Issue #116](https://github.com/breierron/kriyastack/issues/116).
 <img src="https://raw.githubusercontent.com/breierron/kriyastack/main/assets/avatars/sutra.png" width="48" alt="Sutra: a continuous teal thread weaving through four colored nodes."> **Sutra**
 
-**Status:** Approved planning guidance. This page does not authorize
+**Status:** Historical planning guidance. This page does not authorize
 implementation, repository creation, code deletion, or publication of future
 work.
 
@@ -37,7 +42,7 @@ Ron retains product, architecture, publication, approval, and merge authority.
 Sutra coordinates, Dharma reviews, Karma implements approved work, and Vidya
 provides bounded research.
 
-## Current open Issues
+## Open Issues at snapshot time
 
 These are the only currently open Issues:
 

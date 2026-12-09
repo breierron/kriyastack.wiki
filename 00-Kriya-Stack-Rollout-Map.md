@@ -1,14 +1,19 @@
 # Kriya Stack - Rollout Map
 
-> **Status:** Approved planning document; provenance correction published
+> **Status:** Dated planning document; provenance correction published
 > **Scope:** Planned rollout of Kriya Stack guidance into the private sandbox consumer
-> **Authority:** Planning record only; Ron retains architecture, approval, publication, and merge authority
+> **Authority:** Historical planning record only; Ron retains architecture, approval, publication, and merge authority
 > **Recorded:** 2026-12-07; provenance correction: 2026-12-08
 > **Provenance:** Issue [#80](https://github.com/breierron/kriyastack/issues/80), Ron's approved limited correction, and Issues [#81](https://github.com/breierron/kriyastack/issues/81), [#82](https://github.com/breierron/kriyastack/issues/82), and [#83](https://github.com/breierron/kriyastack/issues/83)
 > **Related repository:** [kriyastack-sandbox](https://github.com/breierron/kriyastack-sandbox)
 > **Published facts:** The sandbox repository is private, uses `main`, and currently contains only a Hello World README.
-> **Remaining uncertainty:** Readiness Issues #81-#83 have no Ron implementation approval; the sandbox architecture/consumption decisions, immutable-ref policy, and POC success decision remain open in their relevant Issues.
+> **Remaining uncertainty:** Readiness Issues #81-#83 have no Ron implementation approval; the sandbox architecture/consumption decisions, immutable-ref policy, and POC success decision remain open in their relevant Issues. This page is not the current roadmap.
 > **Boundary:** This page does not authorize sandbox integration, application implementation, workout-app adoption, credentials, deployment, runtime redesign, or deletion of application code.
+
+> **Current records:** The accepted Kriya Stack and sandbox boundary is in the
+> [repository architecture document](https://github.com/breierron/kriyastack/blob/main/docs/architecture/current-stack-and-sandbox-boundary.md).
+> The fresh sandbox roadmap is being prepared under
+> [Issue #116](https://github.com/breierron/kriyastack/issues/116).
 
 ## Purpose
 

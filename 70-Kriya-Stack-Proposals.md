@@ -10,5 +10,5 @@
 > **Remaining uncertainty:** Proposal status changes only through explicit approval.
 > **Boundary:** This index does not create agents, workflows, repository behavior, or implementation authorization.
 
-- [Target Stack Boundary](31-Kriya-Stack-Architecture-Target-Stack-Boundary)
+- [Target Stack Boundary](31-Kriya-Stack-Architecture-Target-Stack-Boundary) — historical proposal, superseded by the current repository architecture document
 - [Candidate Agent Additions](71-Kriya-Stack-Candidate-Agent-Additions)

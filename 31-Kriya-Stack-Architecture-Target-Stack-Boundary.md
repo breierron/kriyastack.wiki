@@ -1,25 +1,31 @@
 # Kriya Stack — Architecture — Target Stack Boundary
 
-> **Status:** Proposal
+> **Status:** Superseded historical proposal
 > **Scope:** Proposed Kriya Stack target architecture
-> **Authority:** Advisory proposal; not accepted architecture or implementation authorization.
+> **Authority:** Historical proposal only; the current boundary is recorded in the repository architecture document and this page does not authorize implementation.
 > **Recorded:** 2026-12-07
 > **Provenance:** Original Wiki page Kriya-Stack-Agentic-Engineering-Stack-Target-Architecture.md migrated under approved Issue #77 using Vidya’s complete proposal.
 > **Related Issues:** Issue #77; see preserved Issue references below.
 > **Published facts:** The original page content and cited links are preserved below with navigation terminology updated.
-> **Remaining uncertainty:** Current status, external link behavior, and proposal acceptance remain subject to the source records and later approved work.
+> **Remaining uncertainty:** This page preserves the proposal and its historical Issue sequence; current boundary details, sandbox scope, and implementation readiness are governed by the repository architecture document and current Issues.
 > **Boundary:** This Wiki reorganization does not change runtime/application code, remediate security findings, or alter agent/workflow behavior.
 > **Proposal only — Issue [#53](https://github.com/breierron/kriyastack/issues/53).**
 > This page proposes the boundary between Kriya Stack's development-agent
 > stack/future plugin host and the future website repository. It does not
 > authorize extraction, repository creation, plugin implementation, or other
 > consequential work.
+> **Replacement:** [Current Kriya Stack and Sandbox Boundary](https://github.com/breierron/kriyastack/blob/main/docs/architecture/current-stack-and-sandbox-boundary.md), recorded under [Issue #114](https://github.com/breierron/kriyastack/issues/114).
 
-**Status:** Proposed target architecture
+**Status:** Superseded historical proposal
 
 **Recorded:** 2026-12-07T21:52:21Z
 
 ## Scope and baseline
+
+The current Kriya Stack and sandbox boundary is recorded in the
+[repository architecture document](https://github.com/breierron/kriyastack/blob/main/docs/architecture/current-stack-and-sandbox-boundary.md).
+This page remains available because it preserves the proposal, its sources,
+and its historical decision sequence.
 
 The [Kriya Stack Prototype Architecture](61-Kriya-Stack-Prototype-Architecture-Workout-Application)
 remains the historical/application baseline for the personal workout prototype.
@@ -184,6 +190,8 @@ Recorded against repository and Wiki state at 2026-12-07T21:52:21Z:
 
 - [Issue #53](https://github.com/breierron/kriyastack/issues/53), approved
   proposal-only scope and acceptance criteria;
+- [Issue #114](https://github.com/breierron/kriyastack/issues/114), current
+  architecture and sandbox-boundary decision;
 - [Issue #54](https://github.com/breierron/kriyastack/issues/54), deferred
   extraction inventory and boundary;
 - repository `README.md` and [`docs/role-attribution.md`](https://github.com/breierron/kriyastack/blob/main/docs/role-attribution.md);

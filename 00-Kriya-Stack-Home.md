@@ -29,6 +29,13 @@
 - [Application History](60-Kriya-Stack-Application-History)
 - [Proposals](70-Kriya-Stack-Proposals)
 
+The current Kriya Stack and sandbox boundary is recorded in the repository
+document [Current Kriya Stack and Sandbox
+Boundary](https://github.com/breierron/kriyastack/blob/main/docs/architecture/current-stack-and-sandbox-boundary.md).
+The fresh Trivia Game Sandbox roadmap is tracked in
+[Issue #116](https://github.com/breierron/kriyastack/issues/116) and is not
+published here yet.
+
 ## Status and scope convention
 
 Every canonical page begins with status, scope, authority, recorded date, provenance, related Issues, published facts, remaining uncertainty, and a non-authorization boundary. Numeric prefixes control navigation order only; they do not imply authority.
