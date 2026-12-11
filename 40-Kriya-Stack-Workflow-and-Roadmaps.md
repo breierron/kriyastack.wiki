@@ -12,6 +12,5 @@
 
 - [Transition Snapshot](41-Kriya-Stack-Roadmap-Transition-Snapshot)
 - [Completion Snapshot](42-Kriya-Stack-Roadmap-Completion-Snapshot)
-- [Rollout Map](00-Kriya-Stack-Rollout-Map) — dated planning record, not a current roadmap
 - [Issue #116 - Fresh Trivia Game Sandbox roadmap](https://github.com/breierron/kriyastack/issues/116) — current roadmap work, not yet published
-- [Engineering Principles](10-Kriya-Stack-Engineering-Principles)
+- [Engineering Principles](https://github.com/breierron/kriyastack/blob/main/README.md#engineering-principles)

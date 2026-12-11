@@ -214,8 +214,8 @@ workflow is created.
 
 ## Related guidance
 
-- [Engineering Principles](10-Kriya-Stack-Engineering-Principles)
-- [Agent Knowledge Architecture](11-Kriya-Stack-Engineering-Principles-Agent-Knowledge)
-- [Evaluating Agent and Workflow Quality](12-Kriya-Stack-Engineering-Principles-Workflow-Quality)
-- [Architecture Documents to Issues and Pull Requests](17-Kriya-Stack-Engineering-Principles-Architecture-to-Issues-PRs)
+- [Engineering Principles](https://github.com/breierron/kriyastack/blob/main/README.md#engineering-principles)
+- [Agent Knowledge Architecture](https://github.com/breierron/kriyastack/blob/main/docs/architecture/knowledge-model.md)
+- [Evaluating Agent and Workflow Quality](https://github.com/breierron/kriyastack/blob/main/docs/architecture/agentic-workflow-boundaries.md#observability-testing-and-security)
+- [Architecture Documents to Issues and Pull Requests](https://github.com/breierron/kriyastack/blob/main/docs/process/architecture-to-issues.md)
 - [Role attribution and formal review limits](https://github.com/breierron/kriyastack/blob/main/docs/role-attribution.md)

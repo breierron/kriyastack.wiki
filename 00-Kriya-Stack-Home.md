@@ -21,10 +21,9 @@
 
 ## Canonical navigation
 
-- [Engineering Principles](10-Kriya-Stack-Engineering-Principles)
+- [Engineering Principles](https://github.com/breierron/kriyastack/blob/main/README.md#engineering-principles)
 - [Architecture and Decisions](30-Kriya-Stack-Architecture-and-Decisions)
 - [Workflow and Roadmaps](40-Kriya-Stack-Workflow-and-Roadmaps)
-- [Rollout Map](00-Kriya-Stack-Rollout-Map)
 - [Security Records](50-Kriya-Stack-Security-Records)
 - [Application History](60-Kriya-Stack-Application-History)
 - [Proposals](70-Kriya-Stack-Proposals)

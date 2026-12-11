@@ -197,7 +197,7 @@ Recorded against repository and Wiki state at 2026-12-07T21:52:21Z:
 - repository `README.md` and [`docs/role-attribution.md`](https://github.com/breierron/kriyastack/blob/main/docs/role-attribution.md);
 - [Kriya Stack Prototype Architecture](61-Kriya-Stack-Prototype-Architecture-Workout-Application);
 - [Kriya Stack Completion Roadmap](42-Kriya-Stack-Roadmap-Completion-Snapshot);
-- [Engineering Principles — Agentic Engineering Stacks](13-Kriya-Stack-Engineering-Principles-Agentic-Stacks).
+- [Agentic Workflow Boundaries](https://github.com/breierron/kriyastack/blob/main/docs/architecture/agentic-workflow-boundaries.md).
 
 The three Initial Security Review findings are **unaffected** by this
 documentation-only proposal: unencrypted browser `localStorage`, unauthenticated
