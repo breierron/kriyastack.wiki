@@ -11,3 +11,5 @@ Each entry records a dated snapshot, not live status. See the entry’s source
 links for Issue and pull request status, decisions, and approvals.
 
 ## Entries
+
+- [2026-12-11 22:09:06 UTC](https://github.com/breierron/kriyastack/wiki/Standup-2026-12-11-220906Z)
