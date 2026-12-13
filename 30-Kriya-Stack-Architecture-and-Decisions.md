@@ -10,6 +10,16 @@
 > **Remaining uncertainty:** No architecture is accepted by navigation alone.
 > **Boundary:** This index does not authorize implementation or change runtime architecture.
 
-- [Current Kriya Stack and Sandbox Boundary](https://github.com/breierron/kriyastack/blob/main/docs/architecture/current-stack-and-sandbox-boundary.md) — current repository architecture decision
+## Current boundary
+
+- [Kriya Stack and Consuming Project Boundary](https://github.com/breierron/kriyastack/blob/main/docs/architecture/current-stack-and-sandbox-boundary.md) — current repository ownership and authority guidance
+
+## Optional historical references
+
 - [Target Stack Boundary](31-Kriya-Stack-Architecture-Target-Stack-Boundary) — superseded historical proposal; retained for provenance
-- [Application History](60-Kriya-Stack-Application-History) — consuming-application context, not Kriya Stack architecture
+- [Issue #122](https://github.com/breierron/kriyastack/issues/122) — retired application removal record, not Kriya Stack architecture
+
+![KARMA कर्म — Karma, lemma karman. Dictionary gloss: action, work, deed, function, duty, practice. A light Wiki and document header using the Karma role icon; project metaphor: ascending steps for approved implementation.](https://raw.githubusercontent.com/breierron/kriyastack/main/assets/headers/karma-wiki-light.svg)
+
+> **Revision record (2026-12-13):** Karma — implementation (`@breierron`).
+> [Issue #184](https://github.com/breierron/kriyastack/issues/184) distinguishes current ownership guidance from historical proposals without changing the boundary or authorizing application work. Mānava retains approval and publication authority.
